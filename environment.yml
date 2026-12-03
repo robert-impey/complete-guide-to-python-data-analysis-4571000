@@ -7,8 +7,10 @@ dependencies:
 - faker
 - ipykernel
 - ipywidgets
+- jupyterlab
 - lxml
 - matplotlib
+- notebook
 - numpy
 - pandas
 - plotly
