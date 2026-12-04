@@ -636,13 +636,13 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
+    libgcc: '>=15'
     __glibc: '>=2.17,<3.0.a0'
     aws-c-cal: '>=1.0.0,<1.1.0a0'
-    aws-c-common: '>=1.0.5,<1.1.0a0'
-    aws-c-http: '>=1.2.0,<1.3.0a0'
     aws-c-io: '>=1.1.2,<1.2.0a0'
+    aws-c-http: '>=1.2.0,<1.3.0a0'
     aws-c-sdkutils: '>=1.0.1,<1.1.0a0'
-    libgcc: '>=15'
+    aws-c-common: '>=1.0.5,<1.1.0a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/aws-c-auth-1.0.4-h08ce118_2.conda
   hash:
     md5: 2665ec49997973aff4dcdec3f59e0e0c
@@ -707,10 +707,10 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
-    aws-c-common: '>=1.0.7,<1.1.0a0'
     libgcc: '>=15'
+    __glibc: '>=2.17,<3.0.a0'
     openssl: '>=3.5.10,<4.0a0'
+    aws-c-common: '>=1.0.7,<1.1.0a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/aws-c-cal-1.0.0-hcf7459e_2.conda
   hash:
     md5: ee864832e3726bd0d18ea58a797546b1
@@ -763,8 +763,8 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
     libgcc: '>=15'
+    __glibc: '>=2.17,<3.0.a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/aws-c-common-1.0.7-hebe6cf0_1.conda
   hash:
     md5: 0494e7a778da4db51f273ac4a5411f7c
@@ -815,8 +815,8 @@ package:
   platform: linux-64
   dependencies:
     __glibc: '>=2.17,<3.0.a0'
-    aws-c-common: '>=1.0.7,<1.1.0a0'
     libgcc: '>=15'
+    aws-c-common: '>=1.0.7,<1.1.0a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/aws-c-compression-1.0.0-ha404f16_2.conda
   hash:
     md5: 3ffb65293e376e9657bb047d2b5819c6
@@ -869,12 +869,12 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
-    aws-c-common: '>=1.0.5,<1.1.0a0'
-    aws-c-io: '>=1.1.2,<1.2.0a0'
-    aws-checksums: '>=1.0.1,<1.0.2.0a0'
     libgcc: '>=15'
+    __glibc: '>=2.17,<3.0.a0'
     libstdcxx: '>=15'
+    aws-c-io: '>=1.1.2,<1.2.0a0'
+    aws-c-common: '>=1.0.5,<1.1.0a0'
+    aws-checksums: '>=1.0.1,<1.0.2.0a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/aws-c-event-stream-1.0.0-h12d9caf_3.conda
   hash:
     md5: 2ed3266b07d91ad898dd3bca7aaa8216
@@ -936,11 +936,11 @@ package:
   platform: linux-64
   dependencies:
     __glibc: '>=2.17,<3.0.a0'
+    libgcc: '>=15'
     aws-c-cal: '>=1.0.0,<1.1.0a0'
+    aws-c-io: '>=1.1.2,<1.2.0a0'
     aws-c-common: '>=1.0.5,<1.1.0a0'
     aws-c-compression: '>=1.0.0,<1.1.0a0'
-    aws-c-io: '>=1.1.2,<1.2.0a0'
-    libgcc: '>=15'
   url: https://conda.anaconda.org/conda-forge/linux-64/aws-c-http-1.2.0-hb7dfbc4_0.conda
   hash:
     md5: 6dee6b340c0a0e5b8deaf0d256b71f1a
@@ -1003,10 +1003,10 @@ package:
   platform: linux-64
   dependencies:
     __glibc: '>=2.17,<3.0.a0'
-    aws-c-cal: '>=1.0.0,<1.1.0a0'
-    aws-c-common: '>=1.0.7,<1.1.0a0'
     libgcc: '>=15'
+    aws-c-common: '>=1.0.7,<1.1.0a0'
     s2n: '>=1.7.14,<1.7.15.0a0'
+    aws-c-cal: '>=1.0.0,<1.1.0a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/aws-c-io-1.1.4-hb517676_0.conda
   hash:
     md5: d7c0d24d53871ac8bf41a9a72098309a
@@ -1063,11 +1063,11 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
+    libgcc: '>=15'
     __glibc: '>=2.17,<3.0.a0'
     aws-c-common: '>=1.0.6,<1.1.0a0'
-    aws-c-http: '>=1.2.0,<1.3.0a0'
     aws-c-io: '>=1.1.2,<1.2.0a0'
-    libgcc: '>=15'
+    aws-c-http: '>=1.2.0,<1.3.0a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/aws-c-mqtt-1.0.0-h96e0eaf_3.conda
   hash:
     md5: 0fe4c60396e30afa09ac63e57dc459de
@@ -1127,14 +1127,14 @@ package:
   platform: linux-64
   dependencies:
     __glibc: '>=2.17,<3.0.a0'
+    libgcc: '>=15'
+    aws-c-http: '>=1.2.0,<1.3.0a0'
     aws-c-auth: '>=1.0.4,<1.1.0a0'
     aws-c-cal: '>=1.0.0,<1.1.0a0'
-    aws-c-common: '>=1.0.5,<1.1.0a0'
-    aws-c-http: '>=1.2.0,<1.3.0a0'
-    aws-c-io: '>=1.1.2,<1.2.0a0'
     aws-checksums: '>=1.0.1,<1.0.2.0a0'
-    libgcc: '>=15'
+    aws-c-io: '>=1.1.2,<1.2.0a0'
     openssl: '>=3.5.9,<4.0a0'
+    aws-c-common: '>=1.0.5,<1.1.0a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/aws-c-s3-1.5.2-hc414f84_1.conda
   hash:
     md5: 1ca8f0375eb395b587d491eea33462e5
@@ -1202,9 +1202,9 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
+    libgcc: '>=15'
     __glibc: '>=2.17,<3.0.a0'
     aws-c-common: '>=1.0.7,<1.1.0a0'
-    libgcc: '>=15'
   url: https://conda.anaconda.org/conda-forge/linux-64/aws-c-sdkutils-1.0.1-ha404f16_1.conda
   hash:
     md5: a6e7567e1ad7ad9c56217c95ed03860d
@@ -1257,9 +1257,9 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
+    libgcc: '>=15'
     __glibc: '>=2.17,<3.0.a0'
     aws-c-common: '>=1.0.7,<1.1.0a0'
-    libgcc: '>=15'
   url: https://conda.anaconda.org/conda-forge/linux-64/aws-checksums-1.0.1-ha404f16_2.conda
   hash:
     md5: 60520e6793bfc7b9c142334165ecb329
@@ -1312,18 +1312,18 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
+    libgcc: '>=15'
     __glibc: '>=2.17,<3.0.a0'
-    aws-c-auth: '>=1.0.4,<1.1.0a0'
-    aws-c-cal: '>=1.0.0,<1.1.0a0'
-    aws-c-common: '>=1.0.6,<1.1.0a0'
-    aws-c-event-stream: '>=1.0.0,<1.1.0a0'
-    aws-c-http: '>=1.2.0,<1.3.0a0'
-    aws-c-io: '>=1.1.2,<1.2.0a0'
-    aws-c-mqtt: '>=1.0.0,<1.1.0a0'
+    libstdcxx: '>=15'
     aws-c-s3: '>=1.5.2,<1.6.0a0'
     aws-c-sdkutils: '>=1.0.1,<1.1.0a0'
-    libgcc: '>=15'
-    libstdcxx: '>=15'
+    aws-c-http: '>=1.2.0,<1.3.0a0'
+    aws-c-io: '>=1.1.2,<1.2.0a0'
+    aws-c-auth: '>=1.0.4,<1.1.0a0'
+    aws-c-mqtt: '>=1.0.0,<1.1.0a0'
+    aws-c-event-stream: '>=1.0.0,<1.1.0a0'
+    aws-c-cal: '>=1.0.0,<1.1.0a0'
+    aws-c-common: '>=1.0.6,<1.1.0a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/aws-crt-cpp-0.43.9-ha92ca41_2.conda
   hash:
     md5: 7b57f16aa557fe69928fe93935eaf76e
@@ -1402,14 +1402,14 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
-    aws-c-common: '>=1.0.6,<1.1.0a0'
-    aws-c-event-stream: '>=1.0.0,<1.1.0a0'
-    aws-crt-cpp: '>=0.43.9,<0.43.10.0a0'
-    libcurl: '>=8.23.0,<9.0a0'
     libgcc: '>=15'
     libstdcxx: '>=15'
+    __glibc: '>=2.17,<3.0.a0'
+    aws-c-event-stream: '>=1.0.0,<1.1.0a0'
+    libcurl: '>=8.23.0,<9.0a0'
+    aws-c-common: '>=1.0.6,<1.1.0a0'
     libzlib: '>=1.3.2,<2.0a0'
+    aws-crt-cpp: '>=0.43.9,<0.43.10.0a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/aws-sdk-cpp-1.11.931-hc5ddcdf_1.conda
   hash:
     md5: 62892f3b38466b0eee2426423865940a
@@ -1813,8 +1813,8 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    backports: ''
     python: ''
+    backports: ''
   url: https://conda.anaconda.org/conda-forge/noarch/backports.tarfile-1.2.0-pyhcf101f3_2.conda
   hash:
     md5: bea46844deb274b2cc2a3a941745fa73
@@ -2520,9 +2520,9 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    msgpack-python: '>=0.5.2,<2.0.0'
     python: ''
     requests: '>=2.16.0'
+    msgpack-python: '>=0.5.2,<2.0.0'
   url: https://conda.anaconda.org/conda-forge/noarch/cachecontrol-0.15.0-pyh5ded981_0.conda
   hash:
     md5: 7066d17d723482da62eece471190ac63
@@ -2576,9 +2576,9 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
+    python: ''
     cachecontrol: ==0.15.0
     filelock: '>=3.8.0'
-    python: ''
   url: https://conda.anaconda.org/conda-forge/noarch/cachecontrol-with-filecache-0.15.0-pyhc367140_0.conda
   hash:
     md5: 63ccc5e1e9e579e2650947d6ed00bbdf
@@ -2839,11 +2839,11 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
+    python: ''
+    libgcc: '>=15'
     __glibc: '>=2.17,<3.0.a0'
     _python_abi3_support: 1.*
     cpython: '>=3.9'
-    libgcc: '>=15'
-    python: ''
   url: https://conda.anaconda.org/conda-forge/linux-64/charset-normalizer-3.5.3-h1114479_0.conda
   hash:
     md5: 75cade43c8565442523b42bd3c1f99bd
@@ -3373,11 +3373,11 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
-    libgcc: '>=15'
-    libstdcxx: '>=15'
     numpy: '>=2.0'
     python: ''
+    __glibc: '>=2.17,<3.0.a0'
+    libstdcxx: '>=15'
+    libgcc: '>=15'
     python_abi: 3.14.*
   url: https://conda.anaconda.org/conda-forge/linux-64/contourpy-1.4.0-py314h5383ef5_3.conda
   hash:
@@ -3539,13 +3539,13 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
+    python: ''
+    cffi: '>=2.0'
+    libgcc: '>=15'
     __glibc: '>=2.17,<3.0.a0'
     _python_abi3_support: 1.*
-    cffi: '>=2.0'
     cpython: '>=3.11'
-    libgcc: '>=15'
     openssl: '>=3.5.10,<4.0a0'
-    python: ''
   url: https://conda.anaconda.org/conda-forge/linux-64/cryptography-51.0.1-py311hc91d8b8_0.conda
   hash:
     md5: 6731977813b744302d296d1a164f86e1
@@ -3624,11 +3624,11 @@ package:
   platform: linux-64
   dependencies:
     __glibc: '>=2.17,<3.0.a0'
-    libexpat: '>=2.8.1,<3.0a0'
     libgcc: '>=15'
-    libglib: '>=2.88.3,<3.0a0'
     libstdcxx: '>=15'
+    libexpat: '>=2.8.1,<3.0a0'
     libzlib: '>=1.3.2,<2.0a0'
+    libglib: '>=2.88.3,<3.0a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/dbus-1.16.2-he8c428d_2.conda
   hash:
     md5: a6eb37b51be1a9a654dc3a8aca039b1a
@@ -3640,10 +3640,10 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
+    python: ''
     __glibc: '>=2.17,<3.0.a0'
     libgcc: '>=15'
     libstdcxx: '>=15'
-    python: ''
     python_abi: 3.14.*
   url: https://conda.anaconda.org/conda-forge/linux-64/debugpy-1.8.22-py314hf3b331d_1.conda
   hash:
@@ -3876,13 +3876,13 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
+    python: ''
     appdirs: ''
     click: '>=5.1'
-    conda-package-streaming: ''
     filelock: ''
     packaging: '>=22'
-    python: ''
     requests: '>=2'
+    conda-package-streaming: ''
   url: https://conda.anaconda.org/conda-forge/noarch/ensureconda-1.8.0-pyhc364b38_0.conda
   hash:
     md5: bc744eacea11dd89f8b7c40ef0c520eb
@@ -4315,10 +4315,10 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    font-ttf-dejavu-sans-mono: ''
-    font-ttf-inconsolata: ''
-    font-ttf-source-code-pro: ''
     font-ttf-ubuntu: ''
+    font-ttf-inconsolata: ''
+    font-ttf-dejavu-sans-mono: ''
+    font-ttf-source-code-pro: ''
   url: https://conda.anaconda.org/conda-forge/noarch/fonts-conda-forge-1-hc364b38_1.conda
   hash:
     md5: a7970cd949a077b7cb9696379d338681
@@ -4360,11 +4360,11 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
-    brotli: ''
-    libgcc: '>=15'
-    munkres: ''
     python: ''
+    brotli: ''
+    munkres: ''
+    __glibc: '>=2.17,<3.0.a0'
+    libgcc: '>=15'
     python_abi: 3.14.*
   url: https://conda.anaconda.org/conda-forge/linux-64/fonttools-4.69.1-py314h93e9acf_1.conda
   hash:
@@ -4645,8 +4645,8 @@ package:
   platform: linux-64
   dependencies:
     __glibc: '>=2.17,<3.0.a0'
-    libgcc: '>=15'
     libstdcxx: '>=15'
+    libgcc: '>=15'
   url: https://conda.anaconda.org/conda-forge/linux-64/gflags-2.3.1-hee9eb32_1.conda
   hash:
     md5: 9fc2378c438c4855912b4920f1ce4a06
@@ -4736,8 +4736,8 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    gitdb: '>=4.0.1,<5'
     python: ''
+    gitdb: '>=4.0.1,<5'
     typing_extensions: '>=3.10.0.2'
   url: https://conda.anaconda.org/conda-forge/noarch/gitpython-3.2.1-pyh5ded981_0.conda
   hash:
@@ -4836,8 +4836,8 @@ package:
   platform: linux-64
   dependencies:
     __glibc: '>=2.17,<3.0.a0'
-    libgcc: '>=14'
     libstdcxx: '>=14'
+    libgcc: '>=14'
   url: https://conda.anaconda.org/conda-forge/linux-64/graphite2-1.3.15-h54a6638_1.conda
   hash:
     md5: f9fe2984587fa8235a6af6004760cd18
@@ -4928,9 +4928,9 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    hpack: '>=4.2,<5'
-    hyperframe: '>=6.1,<7'
     python: ''
+    hyperframe: '>=6.1,<7'
+    hpack: '>=4.2,<5'
   url: https://conda.anaconda.org/conda-forge/noarch/h2-4.4.1-pyhcf101f3_0.conda
   hash:
     md5: e652ac7756069c456d0da2a922cd7df5
@@ -5133,12 +5133,12 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    anyio: '>=4.0,<5.0'
-    certifi: ''
+    python: ''
     h11: '>=0.16'
     h2: '>=3,<5'
-    python: ''
     sniffio: 1.*
+    anyio: '>=4.0,<5.0'
+    certifi: ''
   url: https://conda.anaconda.org/conda-forge/noarch/httpcore-1.0.9-pyh29332c3_0.conda
   hash:
     md5: 4f14640d58e2cc0aa0819d9d8ba125bb
@@ -5314,8 +5314,8 @@ package:
   platform: linux-64
   dependencies:
     __glibc: '>=2.17,<3.0.a0'
-    libgcc: '>=15'
     libstdcxx: '>=15'
+    libgcc: '>=15'
   url: https://conda.anaconda.org/conda-forge/linux-64/icu-79.1-py314hb486520_0.conda
   hash:
     md5: 0be836734696f6476615ef0e97b388a3
@@ -5360,15 +5360,15 @@ package:
   category: main
   optional: false
 - name: idna
-  version: '3.20'
+  version: '3.21'
   manager: conda
   platform: linux-64
   dependencies:
     python: ''
-  url: https://conda.anaconda.org/conda-forge/noarch/idna-3.20-pyh5ded981_0.conda
+  url: https://conda.anaconda.org/conda-forge/noarch/idna-3.21-pyh5ded981_0.conda
   hash:
-    md5: ee73be987f9de9ea5c2fdaeefa7b6491
-    sha256: e044b1ec829e2e24f971fa3f3408eb26f1db836e521a58f08b0fd9a03fee47be
+    md5: c2d55b698425d36ce568b03a8398ced5
+    sha256: ec6a2dfb061a2a486adf44cf5d1af2dfd80459f2ad55d91c8ce1fe6957f8178f
   category: main
   optional: false
 - name: idna
@@ -5666,7 +5666,6 @@ package:
     ipython_pygments_lexers: '>=1.0.0'
     jedi: '>=0.18.2'
     matplotlib-inline: '>=0.1.6'
-    pexpect: '>4.6'
     prompt-toolkit: '>=3.0.41,<3.1.0'
     psutil: '>=7'
     pygments: '>=2.14.0'
@@ -5674,6 +5673,7 @@ package:
     stack_data: '>=0.6.0'
     traitlets: '>=5.13.0'
     typing_extensions: '>=4.6'
+    pexpect: '>4.6'
   url: https://conda.anaconda.org/conda-forge/noarch/ipython-9.19.1-pyh53cf698_0.conda
   hash:
     md5: 241c5b1baacb450572e47c369905acc0
@@ -5754,8 +5754,8 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    pygments: ''
     python: ''
+    pygments: ''
   url: https://conda.anaconda.org/conda-forge/noarch/ipython_pygments_lexers-1.2.0-pyh5ded981_0.conda
   hash:
     md5: 1f7299a3ece08f8b817a329fb732fa37
@@ -5926,8 +5926,8 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    more-itertools: ''
     python: ''
+    more-itertools: ''
   url: https://conda.anaconda.org/conda-forge/noarch/jaraco.classes-3.4.0-pyhcf101f3_3.conda
   hash:
     md5: d59568bad316413c89831456e691de29
@@ -5978,8 +5978,8 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    backports.tarfile: ''
     python: ''
+    backports.tarfile: ''
   url: https://conda.anaconda.org/conda-forge/noarch/jaraco.context-6.1.2-pyhcf101f3_0.conda
   hash:
     md5: b9d2b1ffa307961f6bb7d83c8ba8a8be
@@ -6030,8 +6030,8 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    more-itertools: ''
     python: ''
+    more-itertools: ''
   url: https://conda.anaconda.org/conda-forge/noarch/jaraco.functools-4.6.0-pyhcf101f3_0.conda
   hash:
     md5: 8665b873062a31a90b563bf493f9fb2c
@@ -6082,8 +6082,8 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    parso: '>=0.8.7,<0.9.0'
     python: ''
+    parso: '>=0.8.7,<0.9.0'
   url: https://conda.anaconda.org/conda-forge/noarch/jedi-0.20.1-pyh5ded981_0.conda
   hash:
     md5: 040e99e896e84cc7bdc0246619083931
@@ -6198,8 +6198,8 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    cloudpickle: '>=3.0'
     python: ''
+    cloudpickle: '>=3.0'
   url: https://conda.anaconda.org/conda-forge/noarch/joblib-1.6.0-pyhcf101f3_0.conda
   hash:
     md5: 4ebc70ef1af2e21cdc8edb1bfa1ec28d
@@ -6462,11 +6462,11 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
+    jsonschema: '>=4.26.0,<4.26.1.0a0'
     fqdn: ''
     idna: ''
     isoduration: ''
     jsonpointer: '>1.13'
-    jsonschema: '>=4.26.0,<4.26.1.0a0'
     rfc3339-validator: ''
     rfc3986-validator: '>0.1.0'
     rfc3987-syntax: '>=1.1.0'
@@ -6731,8 +6731,8 @@ package:
   platform: linux-64
   dependencies:
     __unix: ''
-    platformdirs: '>=2.5'
     python: ''
+    platformdirs: '>=2.5'
     traitlets: '>=5.3'
   url: https://conda.anaconda.org/conda-forge/noarch/jupyter_core-5.9.1-pyhc90fa1f_0.conda
   hash:
@@ -7411,10 +7411,10 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
-    libgcc: '>=15'
-    libstdcxx: '>=15'
     python: ''
+    __glibc: '>=2.17,<3.0.a0'
+    libstdcxx: '>=15'
+    libgcc: '>=15'
     python_abi: 3.14.*
   url: https://conda.anaconda.org/conda-forge/linux-64/kiwisolver-1.5.1-py314h5383ef5_5.conda
   hash:
@@ -8505,14 +8505,14 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
-    libgcc: '>=15'
-    libllvm23: '>=23.1.7,<23.2.0a0'
     libstdcxx: '>=15'
+    libgcc: '>=15'
+    __glibc: '>=2.17,<3.0.a0'
     libxml2: ''
     libxml2-16: '>=2.15.4'
     libzlib: '>=1.3.2,<2.0a0'
     zstd: '>=1.6.0,<1.7.0a0'
+    libllvm23: '>=23.1.7,<23.2.0a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/libclang-cpp23.1-23.1.7-default_h4751824_0.conda
   hash:
     md5: 904f90f6dfb9cc49300f0f104c47d07c
@@ -8524,15 +8524,15 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
     libclang-cpp23.1: ==23.1.7
-    libgcc: '>=15'
-    libllvm23: '>=23.1.7,<23.2.0a0'
     libstdcxx: '>=15'
+    libgcc: '>=15'
+    __glibc: '>=2.17,<3.0.a0'
     libxml2: ''
     libxml2-16: '>=2.15.4'
     libzlib: '>=1.3.2,<2.0a0'
     zstd: '>=1.6.0,<1.7.0a0'
+    libllvm23: '>=23.1.7,<23.2.0a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/libclang13-23.1.7-default_h599d93d_0.conda
   hash:
     md5: b3eed1f6e3d6c6e5852289f17e7ea399
@@ -8563,8 +8563,8 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
     libgcc: '>=15'
+    __glibc: '>=2.17,<3.0.a0'
     libstdcxx: '>=15'
   url: https://conda.anaconda.org/conda-forge/linux-64/libcrc32c-1.1.2-hee9eb32_1.conda
   hash:
@@ -8797,9 +8797,9 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
+    ncurses: '>=6.6,<7.0a0'
     __glibc: '>=2.17,<3.0.a0'
     libgcc: '>=14'
-    ncurses: '>=6.6,<7.0a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/libedit-3.1.20260512-pl5321h373387f_0.conda
   hash:
     md5: 27dbd7e2984b8fe48e069379636ccfdd
@@ -8865,8 +8865,8 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
     libgcc: '>=14'
+    __glibc: '>=2.17,<3.0.a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/libev-4.33-h280c20c_3.conda
   hash:
     md5: 7bc31538d6e3fb349e897353969237ec
@@ -9287,12 +9287,12 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
-    libffi: '>=3.7.0,<3.8.0a0'
     libgcc: '>=15'
+    __glibc: '>=2.17,<3.0.a0'
+    pcre2: '>=10.49,<10.50.0a0'
+    libffi: '>=3.7.0,<3.8.0a0'
     libiconv: '>=1.18,<2.0a0'
     libzlib: '>=1.3.2,<2.0a0'
-    pcre2: '>=10.49,<10.50.0a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/libglib-2.90.2-hb382ddc_0.conda
   hash:
     md5: 0f408d07fb493bcf4be385d2c6ae097e
@@ -9393,17 +9393,17 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
-    libabseil: '*'
-    libcrc32c: '>=1.1,<2.0a0'
-    libcurl: '>=8.23.0,<9.0a0'
     libgcc: '>=15'
-    libgrpc: '>=1.85.4,<1.86.0a0'
-    libopentelemetry-cpp: '>=1.30.0,<1.31.0a0'
-    libprotobuf: '>=7.35.1,<7.35.2.0a0'
     libstdcxx: '>=15'
-    libzlib: '>=1.3.2,<2.0a0'
+    __glibc: '>=2.17,<3.0.a0'
+    libcrc32c: '>=1.1,<2.0a0'
+    libprotobuf: '>=7.35.1,<7.35.2.0a0'
     openssl: '>=3.5.9,<4.0a0'
+    libgrpc: '>=1.85.4,<1.86.0a0'
+    libzlib: '>=1.3.2,<2.0a0'
+    libabseil: '*'
+    libopentelemetry-cpp: '>=1.30.0,<1.31.0a0'
+    libcurl: '>=8.23.0,<9.0a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/libgoogle-cloud-3.14.2-h11f8ac8_0.conda
   hash:
     md5: 7ba2a6ad770921dc4d53fde8e95ce0b6
@@ -9473,18 +9473,18 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
+    libgoogle-cloud: '>=3.14.2,<3.15.0a0'
     libabseil: '*'
     libcrc32c: '>=1.1,<2.0a0'
     libcurl: '>=8.23.0,<9.0a0'
-    libgcc: '>=15'
-    libgoogle-cloud: '>=3.14.2,<3.15.0a0'
-    libgrpc: '>=1.85.4,<1.86.0a0'
-    libopentelemetry-cpp: '>=1.30.0,<1.31.0a0'
-    libprotobuf: '>=7.35.1,<7.35.2.0a0'
-    libstdcxx: '>=15'
-    libzlib: '>=1.3.2,<2.0a0'
     openssl: '>=3.5.9,<4.0a0'
+    libgcc: '>=15'
+    libstdcxx: '>=15'
+    __glibc: '>=2.17,<3.0.a0'
+    libprotobuf: '>=7.35.1,<7.35.2.0a0'
+    libgrpc: '>=1.85.4,<1.86.0a0'
+    libzlib: '>=1.3.2,<2.0a0'
+    libopentelemetry-cpp: '>=1.30.0,<1.31.0a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/libgoogle-cloud-storage-3.14.2-h66cfe47_0.conda
   hash:
     md5: bb0375c34f271938f7d18b4049bf0a1e
@@ -9566,12 +9566,12 @@ package:
     libsystemd: ''
     libsystemd0: '>=257.13'
     libzlib: '>=1.3.2,<2.0a0'
-    openssl: '>=3.5.9,<4.0a0'
+    openssl: '>=3.5.10,<4.0a0'
     re2: ''
-  url: https://conda.anaconda.org/conda-forge/linux-64/libgrpc-1.85.4-hcdf7605_0.conda
+  url: https://conda.anaconda.org/conda-forge/linux-64/libgrpc-1.85.4-hcdf7605_1.conda
   hash:
-    md5: adb59b036fcf13a84a55009a7b42cec3
-    sha256: 3d33a43ef05a6433de56c52e28cef96fbd20096889965898932e6e360cf32be3
+    md5: 56ac17d7bd4f784c162b7af1944a6f7d
+    sha256: 5c04c5da59a38ce6d48ada36c1368fab078dae0a28e78cfa40a0468b4843206f
   category: main
   optional: false
 - name: libgrpc
@@ -10020,8 +10020,8 @@ package:
   platform: linux-64
   dependencies:
     __glibc: '>=2.17,<3.0.a0'
-    libgcc: '>=15'
     libstdcxx: '>=15'
+    libgcc: '>=15'
     lz4-c: '>=1.11.1,<1.12.0a0'
     zstd: '>=1.6.0,<1.7.0a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/libnanoarrow-0.9.0-hd2f0e73_7.conda
@@ -10051,11 +10051,11 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
-    c-ares: '>=1.34.9,<2.0a0'
     libev: '>=4.33,<4.34.0a0'
+    __glibc: '>=2.17,<3.0.a0'
     libgcc: '>=15'
     libstdcxx: '>=15'
+    c-ares: '>=1.34.9,<2.0a0'
     libzlib: '>=1.3.2,<2.0a0'
     openssl: '>=3.5.9,<4.0a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/libnghttp2-1.71.0-hc5e5977_0.conda
@@ -10103,8 +10103,8 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
     libgcc: '>=15'
+    __glibc: '>=2.17,<3.0.a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/libntlm-1.8-hebe6cf0_3.conda
   hash:
     md5: 60c7515d8ceb35a7bbf3d058d1207396
@@ -10116,10 +10116,10 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
-    libgcc: '>=15'
-    libgfortran: ''
     libgfortran5: '>=15.3.0'
+    libgfortran: ''
+    libgcc: '>=15'
+    __glibc: '>=2.17,<3.0.a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/libopenblas-0.3.34-pthreads_hf13c14d_2.conda
   hash:
     md5: 7e19fcd73d7f0997d3cb3326d2586a86
@@ -10483,10 +10483,10 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
+    libstdcxx: '>=15'
+    libgcc: '>=15'
     __glibc: '>=2.17,<3.0.a0'
     icu: '>=79.1,<80.0a0'
-    libgcc: '>=15'
-    libstdcxx: '>=15'
   url: https://conda.anaconda.org/conda-forge/linux-64/libpsl-0.23.1-h7fe8442_2.conda
   hash:
     md5: 3a377a6b03bcad2601a820b07fab0c64
@@ -10567,10 +10567,10 @@ package:
   platform: linux-64
   dependencies:
     __glibc: '>=2.28,<3.0.a0'
-    fribidi: '>=1.0.18,<2.0a0'
+    libgcc: '>=15'
     libfreetype: '>=2.15.0'
     libfreetype6: '>=2.15.0'
-    libgcc: '>=15'
+    fribidi: '>=1.0.18,<2.0a0'
     libharfbuzz: '>=15.2.0'
   url: https://conda.anaconda.org/conda-forge/linux-64/libraqm-0.11.0-hdfa835b_1.conda
   hash:
@@ -10890,10 +10890,10 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
+    libstdcxx: '>=15'
+    libgcc: '>=15'
     __glibc: '>=2.17,<3.0.a0'
     libevent: '>=2.1.13,<2.1.14.0a0'
-    libgcc: '>=15'
-    libstdcxx: '>=15'
     libzlib: '>=1.3.2,<2.0a0'
     openssl: '>=3.5.9,<4.0a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/libthrift-0.25.0-h06f262d_3.conda
@@ -11100,8 +11100,8 @@ package:
   platform: linux-64
   dependencies:
     __glibc: '>=2.17,<3.0.a0'
-    libgcc: '>=15'
     libstdcxx: '>=15'
+    libgcc: '>=15'
     xorg-libx11: '>=1.8.14,<2.0a0'
     xorg-libxrandr: '>=1.5.5,<2.0a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/libvulkan-loader-1.4.363.0-h0e34353_0.conda
@@ -11236,8 +11236,8 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
     libgcc: '>=14'
+    __glibc: '>=2.17,<3.0.a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/libxcrypt-4.4.38-h280c20c_0.conda
   hash:
     md5: f7a7ff5a6ab331e037abd34f379a631d
@@ -11249,14 +11249,14 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
+    xkeyboard-config: ''
     libgcc: '>=15'
     libstdcxx: '>=15'
-    libxcb: '>=1.17.0,<2.0a0'
+    __glibc: '>=2.17,<3.0.a0'
     libxml2: ''
     libxml2-16: '>=2.15.4'
-    xkeyboard-config: ''
     xorg-libxau: '>=1.0.12,<2.0a0'
+    libxcb: '>=1.17.0,<2.0a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/libxkbcommon-1.13.2-h59c2f34_2.conda
   hash:
     md5: b85ed11539022fbbf4e63117692179ec
@@ -11531,14 +11531,14 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
+    python: ''
     libgcc: '>=15'
+    __glibc: '>=2.17,<3.0.a0'
+    libzlib: '>=1.3.2,<2.0a0'
     libxml2: ''
     libxml2-16: '>=2.15.4'
-    libxslt: '>=1.1.45,<2.0a0'
-    libzlib: '>=1.3.2,<2.0a0'
-    python: ''
     python_abi: 3.14.*
+    libxslt: '>=1.1.45,<2.0a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/lxml-6.2.1-py314h9a24db0_0.conda
   hash:
     md5: c8adb77206b83333b2a0e4ad2546f7ad
@@ -11605,9 +11605,9 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
     libgcc: '>=15'
     libstdcxx: '>=15'
+    __glibc: '>=2.17,<3.0.a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/lz4-c-1.11.1-hee9eb32_0.conda
   hash:
     md5: abddcdd766eb50dd342df795364ce470
@@ -11670,9 +11670,9 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
-    libgcc: '>=15'
     python: ''
+    libgcc: '>=15'
+    __glibc: '>=2.17,<3.0.a0'
     python_abi: 3.14.*
   url: https://conda.anaconda.org/conda-forge/linux-64/markupsafe-3.0.4-py314h93e9acf_5.conda
   hash:
@@ -12071,10 +12071,10 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
-    libgcc: '>=15'
-    libstdcxx: '>=15'
     python: ''
+    __glibc: '>=2.17,<3.0.a0'
+    libstdcxx: '>=15'
+    libgcc: '>=15'
     python_abi: 3.14.*
   url: https://conda.anaconda.org/conda-forge/linux-64/msgpack-python-1.2.4-py314h5383ef5_1.conda
   hash:
@@ -12229,10 +12229,10 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
+    python: ''
     jupyter_client: '>=7.0.0'
     jupyter_core: '>=5.4'
     nbformat: '>=5.2.0'
-    python: ''
     traitlets: '>=5.13'
   url: https://conda.anaconda.org/conda-forge/noarch/nbclient-0.11.0-pyhcf101f3_1.conda
   hash:
@@ -12594,8 +12594,8 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    jupyter-builder: '>=1.0.2,<2'
     jupyter_server: '>=2.19.0,<3'
+    jupyter-builder: '>=1.0.2,<2'
     jupyterlab: '>=4.6.7,<4.7'
     jupyterlab_server: '>=2.28.0,<3'
     notebook-shim: '>=0.2,<0.3'
@@ -12787,14 +12787,14 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
-    libblas: '>=3.9.0,<4.0a0'
-    libcblas: '>=3.9.0,<4.0a0'
-    libgcc: '>=15'
-    liblapack: '>=3.9.0,<4.0a0'
-    libstdcxx: '>=15'
     python: ''
+    libstdcxx: '>=15'
+    libgcc: '>=15'
+    __glibc: '>=2.17,<3.0.a0'
     python_abi: 3.14.*
+    libcblas: '>=3.9.0,<4.0a0'
+    liblapack: '>=3.9.0,<4.0a0'
+    libblas: '>=3.9.0,<4.0a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/numpy-2.5.5-py314hd3a7d6b_1.conda
   hash:
     md5: 8d4c3bb30c09636466f28c6bb7213fa5
@@ -12860,12 +12860,12 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
     libgcc: '>=15'
-    libpng: '>=1.6.58,<1.7.0a0'
+    __glibc: '>=2.17,<3.0.a0'
     libstdcxx: '>=15'
     libtiff: '>=4.7.2,<4.8.0a0'
     libzlib: '>=1.3.2,<2.0a0'
+    libpng: '>=1.6.58,<1.7.0a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/openjpeg-2.5.4-heb1ab33_2.conda
   hash:
     md5: a3f3ac7a68d01c198e276dbb99e62032
@@ -12997,16 +12997,16 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
-    libabseil: '*'
+    tzdata: ''
     libgcc: '>=15'
-    libprotobuf: '>=7.35.1,<7.35.2.0a0'
     libstdcxx: '>=15'
+    __glibc: '>=2.17,<3.0.a0'
+    libprotobuf: '>=7.35.1,<7.35.2.0a0'
     libzlib: '>=1.3.2,<2.0a0'
     lz4-c: '>=1.11.1,<1.12.0a0'
-    snappy: '>=1.3.1,<1.4.0a0'
-    tzdata: ''
     zstd: '>=1.6.0,<1.7.0a0'
+    snappy: '>=1.3.1,<1.4.0a0'
+    libabseil: '*'
   url: https://conda.anaconda.org/conda-forge/linux-64/orc-2.3.1-h12024f3_5.conda
   hash:
     md5: 5915f2595768cc15ee699aa94fab3f3b
@@ -13178,12 +13178,12 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
-    libgcc: '>=15'
-    libstdcxx: '>=15'
-    numpy: '>=1.25,<3'
     python: ''
+    numpy: '>=1.25,<3'
     python-dateutil: '>=2.9.0'
+    libgcc: '>=15'
+    __glibc: '>=2.17,<3.0.a0'
+    libstdcxx: '>=15'
     python_abi: 3.14.*
   url: https://conda.anaconda.org/conda-forge/linux-64/pandas-3.1.2-np2py314h9e1d7c2_0.conda
   hash:
@@ -13499,20 +13499,20 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
+    python: ''
     __glibc: '>=2.17,<3.0.a0'
-    lcms2: '>=2.20,<3.0a0'
+    libgcc: '>=15'
+    libtiff: '>=4.7.2,<4.8.0a0'
     libfreetype: '>=2.14.3'
     libfreetype6: '>=2.14.3'
-    libgcc: '>=15'
-    libjpeg-turbo: '>=3.2.1,<4.0a0'
-    libtiff: '>=4.7.2,<4.8.0a0'
-    libwebp-base: '>=1.6.0,<2.0a0'
-    libxcb: '>=1.17.0,<2.0a0'
     openjpeg: '>=2.5.4,<3.0a0'
-    python: ''
+    lcms2: '>=2.20,<3.0a0'
     python_abi: 3.14.*
-    tk: '>=8.6.13,<8.7.0a0'
     zlib-ng: '>=2.3.3,<2.4.0a0'
+    libwebp-base: '>=1.6.0,<2.0a0'
+    libjpeg-turbo: '>=3.2.1,<4.0a0'
+    libxcb: '>=1.17.0,<2.0a0'
+    tk: '>=8.6.13,<8.7.0a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/pillow-13.0.0-py314h50bfbbb_1.conda
   hash:
     md5: ab2f1ac0d58ab7eb2e7f9f5f48d15f57
@@ -13595,9 +13595,9 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
-    libgcc: '>=14'
     libstdcxx: '>=14'
+    libgcc: '>=14'
+    __glibc: '>=2.17,<3.0.a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/pixman-0.46.4-h54a6638_3.conda
   hash:
     md5: 0ee5bb30034b081a1386c1e2c98ab0a7
@@ -13938,9 +13938,9 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
-    libgcc: '>=15'
     python: ''
+    libgcc: '>=15'
+    __glibc: '>=2.17,<3.0.a0'
     python_abi: 3.14.*
   url: https://conda.anaconda.org/conda-forge/linux-64/psutil-7.2.2-py314hfe1a184_4.conda
   hash:
@@ -14364,11 +14364,11 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    annotated-types: '>=0.6.0'
-    pydantic-core: 2.50.5
-    python: ''
     typing-inspection: '>=0.4.4'
     typing_extensions: '>=4.16.0'
+    python: ''
+    annotated-types: '>=0.6.0'
+    pydantic-core: 2.50.5
   url: https://conda.anaconda.org/conda-forge/noarch/pydantic-2.14.4-pyh5ded981_0.conda
   hash:
     md5: 7d1c1c1a2f13cdd32eb4fafbef4d2ce7
@@ -14428,11 +14428,11 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
-    libgcc: '>=15'
     python: ''
-    python_abi: 3.14.*
     typing-extensions: '>=4.16.0'
+    libgcc: '>=15'
+    __glibc: '>=2.17,<3.0.a0'
+    python_abi: 3.14.*
   url: https://conda.anaconda.org/conda-forge/linux-64/pydantic-core-2.50.5-py314h7e8cd81_0.conda
   hash:
     md5: d5c269c2e79865d4400b0c7cc2ac4c77
@@ -14670,20 +14670,20 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
-    libclang13: '>=23.1.7'
-    libegl: '>=1.7.0,<2.0a0'
-    libgcc: '>=15'
-    libgl: '>=1.7.0,<2.0a0'
-    libopengl: '>=1.7.0,<2.0a0'
+    python: ''
+    qt6-main: '>=6.12.1,<7.0a0'
     libstdcxx: '>=15'
+    libgcc: '>=15'
+    __glibc: '>=2.17,<3.0.a0'
+    libgl: '>=1.7.0,<2.0a0'
+    libclang13: '>=23.1.7'
+    libopengl: '>=1.7.0,<2.0a0'
+    python_abi: 3.14.*
+    libxslt: '>=1.1.45,<2.0a0'
+    libegl: '>=1.7.0,<2.0a0'
     libvulkan-loader: '>=1.4.363.0,<2.0a0'
     libxml2: ''
     libxml2-16: '>=2.15.4'
-    libxslt: '>=1.1.45,<2.0a0'
-    python: ''
-    python_abi: 3.14.*
-    qt6-main: '>=6.12.1,<7.0a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/pyside6-6.12.1-py314h574d94f_1.conda
   hash:
     md5: 4cd1ed8467475c5e3914cee057d427af
@@ -15073,8 +15073,8 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    filelock: '>=3.16.1'
     python: ''
+    filelock: '>=3.16.1'
   url: https://conda.anaconda.org/conda-forge/noarch/python-discovery-1.9.9-pyh5ded981_0.conda
   hash:
     md5: fc381fbe0c29a27b2b754840ce65319e
@@ -15463,11 +15463,11 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
-    libgcc: '>=15'
     python: ''
-    python_abi: 3.14.*
     yaml: '>=0.2.5,<0.3.0a0'
+    libgcc: '>=15'
+    __glibc: '>=2.17,<3.0.a0'
+    python_abi: 3.14.*
   url: https://conda.anaconda.org/conda-forge/linux-64/pyyaml-6.0.3-py314h93e9acf_4.conda
   hash:
     md5: 5bb11815adf77bf5406b3b07deeac7dd
@@ -15526,13 +15526,13 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
-    _python_abi3_support: 1.*
-    cpython: '>=3.12'
+    python: ''
     libgcc: '>=15'
     libstdcxx: '>=15'
-    python: ''
+    __glibc: '>=2.17,<3.0.a0'
     zeromq: '>=4.3.5,<4.4.0a0'
+    _python_abi3_support: 1.*
+    cpython: '>=3.12'
   url: https://conda.anaconda.org/conda-forge/linux-64/pyzmq-27.3.0-py312h8a5ba0d_1.conda
   hash:
     md5: 405416c6c1b4a6369550e839a8c2aaf6
@@ -15650,61 +15650,61 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
-    alsa-lib: '>=1.2.16.1,<1.3.0a0'
-    dbus: '>=1.16.2,<2.0a0'
-    double-conversion: '>=3.4.0,<3.5.0a0'
-    fontconfig: '>=2.18.4,<3.0a0'
-    fonts-conda-ecosystem: ''
-    icu: '>=79.1,<80.0a0'
-    krb5: '>=1.22.2,<1.23.0a0'
-    libbrotlicommon: '>=1.2.1,<1.3.0a0'
-    libbrotlidec: '>=1.2.1,<1.3.0a0'
-    libbrotlienc: '>=1.2.1,<1.3.0a0'
-    libcups: '>=2.4.20,<3.0a0'
-    libdrm: '>=2.4.129,<2.5.0a0'
-    libegl: '>=1.7.0,<2.0a0'
+    libxcb: '>=1.17.0,<2.0a0'
+    xcb-util: '>=0.4.1,<0.5.0a0'
+    xcb-util-wm: '>=0.4.2,<0.5.0a0'
+    xcb-util-keysyms: '>=0.4.1,<0.5.0a0'
+    xcb-util-image: '>=0.4.0,<0.5.0a0'
+    xcb-util-renderutil: '>=0.3.10,<0.4.0a0'
+    xcb-util-cursor: '>=0.1.6,<0.2.0a0'
+    libgl-devel: ''
     libegl-devel: ''
+    libstdcxx: '>=15'
+    libgcc: '>=15'
+    __glibc: '>=2.17,<3.0.a0'
+    xorg-libxdamage: '>=1.1.6,<2.0a0'
+    libxkbcommon: '>=1.13.2,<2.0a0'
+    libsqlite: '>=3.54.1,<4.0a0'
+    pcre2: '>=10.49,<10.50.0a0'
+    double-conversion: '>=3.4.0,<3.5.0a0'
     libfreetype: '>=2.14.3'
     libfreetype6: '>=2.14.3'
-    libgcc: '>=15'
-    libgl: '>=1.7.0,<2.0a0'
-    libgl-devel: ''
-    libglib: '>=2.90.2,<3.0a0'
-    libharfbuzz: '>=15.2.0'
-    libjpeg-turbo: '>=3.2.1,<4.0a0'
-    libpng: '>=1.6.59,<1.7.0a0'
-    libpq: '>=19.0,<20.0a0'
-    libsqlite: '>=3.54.1,<4.0a0'
-    libstdcxx: '>=15'
+    libdrm: '>=2.4.129,<2.5.0a0'
+    xorg-libsm: '>=1.2.6,<2.0a0'
+    icu: '>=79.1,<80.0a0'
+    xorg-libxxf86vm: '>=1.1.7,<2.0a0'
+    libegl: '>=1.7.0,<2.0a0'
     libtiff: '>=4.7.2,<4.8.0a0'
     libvulkan-loader: '>=1.4.357.0,<2.0a0'
-    libwebp-base: '>=1.6.0,<2.0a0'
-    libxcb: '>=1.17.0,<2.0a0'
-    libxkbcommon: '>=1.13.2,<2.0a0'
+    libpng: '>=1.6.59,<1.7.0a0'
+    alsa-lib: '>=1.2.16.1,<1.3.0a0'
+    libglib: '>=2.90.2,<3.0a0'
+    libjpeg-turbo: '>=3.2.1,<4.0a0'
+    xorg-libxtst: '>=1.2.6,<2.0a0'
+    openssl: '>=3.5.9,<4.0a0'
+    libgl: '>=1.7.0,<2.0a0'
+    fontconfig: '>=2.18.4,<3.0a0'
+    fonts-conda-ecosystem: ''
+    libcups: '>=2.4.20,<3.0a0'
+    xorg-libxext: '>=1.3.7,<2.0a0'
     libxml2: ''
     libxml2-16: '>=2.15.4'
-    libzlib: '>=1.3.2,<2.0a0'
-    openssl: '>=3.5.9,<4.0a0'
-    pcre2: '>=10.49,<10.50.0a0'
-    wayland: '>=1.26.0,<2.0a0'
-    xcb-util: '>=0.4.1,<0.5.0a0'
-    xcb-util-cursor: '>=0.1.6,<0.2.0a0'
-    xcb-util-image: '>=0.4.0,<0.5.0a0'
-    xcb-util-keysyms: '>=0.4.1,<0.5.0a0'
-    xcb-util-renderutil: '>=0.3.10,<0.4.0a0'
-    xcb-util-wm: '>=0.4.2,<0.5.0a0'
-    xorg-libice: '>=1.1.2,<2.0a0'
-    xorg-libsm: '>=1.2.6,<2.0a0'
-    xorg-libx11: '>=1.8.14,<2.0a0'
-    xorg-libxcomposite: '>=0.4.7,<1.0a0'
     xorg-libxcursor: '>=1.2.3,<2.0a0'
-    xorg-libxdamage: '>=1.1.6,<2.0a0'
-    xorg-libxext: '>=1.3.7,<2.0a0'
-    xorg-libxrandr: '>=1.5.5,<2.0a0'
-    xorg-libxtst: '>=1.2.6,<2.0a0'
-    xorg-libxxf86vm: '>=1.1.7,<2.0a0'
+    xorg-libxcomposite: '>=0.4.7,<1.0a0'
+    libbrotlicommon: '>=1.2.1,<1.3.0a0'
+    libbrotlienc: '>=1.2.1,<1.3.0a0'
+    libbrotlidec: '>=1.2.1,<1.3.0a0'
+    dbus: '>=1.16.2,<2.0a0'
+    libzlib: '>=1.3.2,<2.0a0'
     zstd: '>=1.6.0,<1.7.0a0'
+    libwebp-base: '>=1.6.0,<2.0a0'
+    wayland: '>=1.26.0,<2.0a0'
+    krb5: '>=1.22.2,<1.23.0a0'
+    xorg-libx11: '>=1.8.14,<2.0a0'
+    xorg-libxrandr: '>=1.5.5,<2.0a0'
+    xorg-libice: '>=1.1.2,<2.0a0'
+    libpq: '>=19.0,<20.0a0'
+    libharfbuzz: '>=15.2.0'
   url: https://conda.anaconda.org/conda-forge/linux-64/qt6-main-6.12.1-pl5321h9b76c1d_2.conda
   hash:
     md5: 1a39b309043eab1ff4da9dae2dbd05c2
@@ -15898,10 +15898,10 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
+    python: ''
     certifi: '>=2023.5.7'
     charset-normalizer: '>=2,<4'
     idna: '>=2.5,<4'
-    python: ''
     urllib3: '>=1.26,<3'
   url: https://conda.anaconda.org/conda-forge/noarch/requests-2.34.2-pyhcf101f3_0.conda
   hash:
@@ -16101,8 +16101,8 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    lark: '>=1.2.2'
     python: ''
+    lark: '>=1.2.2'
   url: https://conda.anaconda.org/conda-forge/noarch/rfc3987-syntax-1.1.0-pyhe01879c_1.conda
   hash:
     md5: 7234f99325263a5af6d4cd195035e8f2
@@ -16153,9 +16153,9 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
-    libgcc: '>=15'
     python: ''
+    libgcc: '>=15'
+    __glibc: '>=2.17,<3.0.a0'
     python_abi: 3.14.*
   url: https://conda.anaconda.org/conda-forge/linux-64/rpds-py-2026.9.1-py314h7e8cd81_1.conda
   hash:
@@ -16264,9 +16264,9 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
+    python: ''
     __glibc: '>=2.17,<3.0.a0'
     libgcc: '>=15'
-    python: ''
     python_abi: 3.14.*
   url: https://conda.anaconda.org/conda-forge/linux-64/ruamel.yaml.clib-0.2.15-py314hfe1a184_6.conda
   hash:
@@ -16350,17 +16350,17 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
-    _openmp_mutex: '>=4.5'
+    python: ''
+    numpy: '>=1.25,<3'
+    scipy: '>=1.10.0'
     joblib: '>=1.4.0'
+    threadpoolctl: '>=3.5.0'
+    narwhals: '>=2.0.1'
+    _openmp_mutex: '>=4.5'
+    __glibc: '>=2.17,<3.0.a0'
     libgcc: '>=15'
     libstdcxx: '>=15'
-    narwhals: '>=2.0.1'
-    numpy: '>=1.25,<3'
-    python: ''
     python_abi: 3.14.*
-    scipy: '>=1.10.0'
-    threadpoolctl: '>=3.5.0'
   url: https://conda.anaconda.org/conda-forge/linux-64/scikit-learn-1.9.1-np2py314h9e1d7c2_1.conda
   hash:
     md5: b0dd28a54d731a0ea172b28d9bc36e35
@@ -16435,17 +16435,17 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
-    libblas: '>=3.9.0,<4.0a0'
-    libcblas: '>=3.9.0,<4.0a0'
-    libgcc: '>=15'
-    libgfortran: ''
-    libgfortran5: '>=15.3.0'
-    liblapack: '>=3.9.0,<4.0a0'
-    libstdcxx: '>=15'
-    numpy: '>=1.25,<3'
     python: ''
+    numpy: '>=1.25,<3'
+    __glibc: '>=2.17,<3.0.a0'
+    libstdcxx: '>=15'
+    libgcc: '>=15'
+    libgfortran5: '>=15.3.0'
+    libgfortran: ''
+    liblapack: '>=3.9.0,<4.0a0'
+    libblas: '>=3.9.0,<4.0a0'
     python_abi: 3.14.*
+    libcblas: '>=3.9.0,<4.0a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/scipy-1.18.1-py314hd3a7d6b_4.conda
   hash:
     md5: 39e55bd564b1b5186547ab8b2fd52146
@@ -16826,9 +16826,9 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
-    libgcc: '>=15'
     libstdcxx: '>=15'
+    libgcc: '>=15'
+    __glibc: '>=2.17,<3.0.a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/simdjson-5.3.0-h4dbf13b_0.conda
   hash:
     md5: fa792d25522d92033a35bfd19789790d
@@ -17160,16 +17160,16 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
-    formulaic: '>=1.1.0'
-    libgcc: '>=15'
+    python: ''
     numpy: '>=1.25,<3'
-    packaging: '>=21.3'
+    scipy: '>=1.8,!=1.9.2'
     pandas: '>=1.4,!=2.1.0'
     patsy: '>=0.5.6'
-    python: ''
+    packaging: '>=21.3'
+    formulaic: '>=1.1.0'
+    libgcc: '>=15'
+    __glibc: '>=2.17,<3.0.a0'
     python_abi: 3.14.*
-    scipy: '>=1.8,!=1.9.2'
   url: https://conda.anaconda.org/conda-forge/linux-64/statsmodels-0.15.0-np2py314h8874201_2.conda
   hash:
     md5: f7ce33f5fb4b72ccfdadcd68571b7a81
@@ -17456,8 +17456,8 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
     libgcc: '>=15'
+    __glibc: '>=2.17,<3.0.a0'
     libzlib: '>=1.3.2,<2.0a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/tk-8.6.13-noxft_h1df4ec4_4.conda
   hash:
@@ -17617,9 +17617,9 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
+    python: ''
     __glibc: '>=2.17,<3.0.a0'
     libgcc: '>=15'
-    python: ''
     python_abi: 3.14.*
   url: https://conda.anaconda.org/conda-forge/linux-64/tornado-6.6.2-py314hfe1a184_0.conda
   hash:
@@ -18187,11 +18187,11 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
+    python: ''
     distlib: '>=0.4.3,<1'
     filelock: '>=3.24.2,<5'
     packaging: '>=26.3'
     platformdirs: '>=4.4,<5'
-    python: ''
     python-discovery: '>=1.6.1'
   url: https://conda.anaconda.org/conda-forge/noarch/virtualenv-21.15.14-pyh5ded981_0.conda
   hash:
@@ -18271,12 +18271,12 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
+    python: '>=3.11'
+    python-abi3: ''
+    libgcc: '>=15'
     __glibc: '>=2.17,<3.0.a0'
     _python_abi3_support: 1.*
     cpython: '>=3.11'
-    libgcc: '>=15'
-    python: '>=3.11'
-    python-abi3: ''
   url: https://conda.anaconda.org/conda-forge/linux-64/wcwidth-0.9.6-py311hd139983_0.conda
   hash:
     md5: 5b7a33473bab7dd360fc759349e8a5b5
@@ -18541,9 +18541,9 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
-    libgcc: '>=15'
     python: ''
+    libgcc: '>=15'
+    __glibc: '>=2.17,<3.0.a0'
     python_abi: 3.14.*
   url: https://conda.anaconda.org/conda-forge/linux-64/wrapt-2.5.2-py314hfe1a184_0.conda
   hash:
@@ -18729,8 +18729,8 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
     libgcc: '>=14'
+    __glibc: '>=2.17,<3.0.a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/xorg-libice-1.1.2-h280c20c_0.conda
   hash:
     md5: 85c9442aec283b4e464fa9ecc484a2f3
@@ -18744,8 +18744,8 @@ package:
   dependencies:
     __glibc: '>=2.17,<3.0.a0'
     libgcc: '>=14'
-    libuuid: '>=2.42.2,<3.0a0'
     xorg-libice: '>=1.1.2,<2.0a0'
+    libuuid: '>=2.42.2,<3.0a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/xorg-libsm-1.2.6-h0d788c3_1.conda
   hash:
     md5: aa7459ed9ad086ba11dda843d764b33d
@@ -18997,8 +18997,8 @@ package:
   manager: conda
   platform: linux-64
   dependencies:
-    __glibc: '>=2.17,<3.0.a0'
     libgcc: '>=15'
+    __glibc: '>=2.17,<3.0.a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/xorg-xorgproto-2025.1-hebe6cf0_3.conda
   hash:
     md5: c3d0a6f03ba3aa312777b41b20a71ec0
@@ -19104,10 +19104,10 @@ package:
   platform: linux-64
   dependencies:
     __glibc: '>=2.17,<3.0.a0'
-    krb5: '>=1.22.2,<1.23.0a0'
     libgcc: '>=15'
-    libsodium: '>=1.0.22,<1.0.23.0a0'
     libstdcxx: '>=15'
+    libsodium: '>=1.0.22,<1.0.23.0a0'
+    krb5: '>=1.22.2,<1.23.0a0'
   url: https://conda.anaconda.org/conda-forge/linux-64/zeromq-4.3.5-h901266b_12.conda
   hash:
     md5: 292a05f1436b98e17055090b5ef07746
