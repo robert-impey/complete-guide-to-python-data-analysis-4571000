@@ -688,14 +688,14 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    vc: '>=14.3,<15'
-    vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
-    aws-c-http: '>=1.2.0,<1.3.0a0'
-    aws-c-sdkutils: '>=1.0.1,<1.1.0a0'
-    aws-c-io: '>=1.1.2,<1.2.0a0'
     aws-c-cal: '>=1.0.0,<1.1.0a0'
     aws-c-common: '>=1.0.5,<1.1.0a0'
+    aws-c-http: '>=1.2.0,<1.3.0a0'
+    aws-c-io: '>=1.1.2,<1.2.0a0'
+    aws-c-sdkutils: '>=1.0.1,<1.1.0a0'
+    ucrt: '>=10.0.20348.0'
+    vc: '>=14.3,<15'
+    vc14_runtime: '>=14.44.35208'
   url: https://conda.anaconda.org/conda-forge/win-64/aws-c-auth-1.0.4-h6bd8025_2.conda
   hash:
     md5: a082d4a10f4fe3f297f96245453ae82d
@@ -748,10 +748,10 @@ package:
   manager: conda
   platform: win-64
   dependencies:
+    aws-c-common: '>=1.0.7,<1.1.0a0'
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35211'
-    ucrt: '>=10.0.20348.0'
-    aws-c-common: '>=1.0.7,<1.1.0a0'
   url: https://conda.anaconda.org/conda-forge/win-64/aws-c-cal-1.0.0-hd4bb2b8_2.conda
   hash:
     md5: 018104683ae6af4816c79f01d35e716c
@@ -800,9 +800,9 @@ package:
   manager: conda
   platform: win-64
   dependencies:
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35211'
-    ucrt: '>=10.0.20348.0'
   url: https://conda.anaconda.org/conda-forge/win-64/aws-c-common-1.0.7-h7a3f0e1_1.conda
   hash:
     md5: 8b9f0d0bcbfb322b2d5839b69f0d0796
@@ -854,10 +854,10 @@ package:
   manager: conda
   platform: win-64
   dependencies:
+    aws-c-common: '>=1.0.7,<1.1.0a0'
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35211'
-    ucrt: '>=10.0.20348.0'
-    aws-c-common: '>=1.0.7,<1.1.0a0'
   url: https://conda.anaconda.org/conda-forge/win-64/aws-c-compression-1.0.0-hd4bb2b8_2.conda
   hash:
     md5: ab2f43c3db6ba1f1b5e809c406275f49
@@ -918,12 +918,12 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    vc: '>=14.3,<15'
-    vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
+    aws-c-common: '>=1.0.5,<1.1.0a0'
     aws-c-io: '>=1.1.2,<1.2.0a0'
     aws-checksums: '>=1.0.1,<1.0.2.0a0'
-    aws-c-common: '>=1.0.5,<1.1.0a0'
+    ucrt: '>=10.0.20348.0'
+    vc: '>=14.3,<15'
+    vc14_runtime: '>=14.44.35208'
   url: https://conda.anaconda.org/conda-forge/win-64/aws-c-event-stream-1.0.0-h4dcf50f_3.conda
   hash:
     md5: c73456c9b71aae3fc6183f8648b52675
@@ -984,13 +984,13 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    vc: '>=14.3,<15'
-    vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
     aws-c-cal: '>=1.0.0,<1.1.0a0'
+    aws-c-common: '>=1.0.5,<1.1.0a0'
     aws-c-compression: '>=1.0.0,<1.1.0a0'
     aws-c-io: '>=1.1.2,<1.2.0a0'
-    aws-c-common: '>=1.0.5,<1.1.0a0'
+    ucrt: '>=10.0.20348.0'
+    vc: '>=14.3,<15'
+    vc14_runtime: '>=14.44.35208'
   url: https://conda.anaconda.org/conda-forge/win-64/aws-c-http-1.2.0-hc307142_0.conda
   hash:
     md5: 0bce506011b07f1c0e4032947ed82231
@@ -1047,11 +1047,11 @@ package:
   manager: conda
   platform: win-64
   dependencies:
+    aws-c-cal: '>=1.0.0,<1.1.0a0'
+    aws-c-common: '>=1.0.7,<1.1.0a0'
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35211'
-    ucrt: '>=10.0.20348.0'
-    aws-c-common: '>=1.0.7,<1.1.0a0'
-    aws-c-cal: '>=1.0.0,<1.1.0a0'
   url: https://conda.anaconda.org/conda-forge/win-64/aws-c-io-1.1.4-h55cd884_0.conda
   hash:
     md5: 6b37d1aeda9babf0c79f7ba78f90cb53
@@ -1109,12 +1109,12 @@ package:
   manager: conda
   platform: win-64
   dependencies:
+    aws-c-common: '>=1.0.6,<1.1.0a0'
+    aws-c-http: '>=1.2.0,<1.3.0a0'
+    aws-c-io: '>=1.1.2,<1.2.0a0'
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
-    aws-c-io: '>=1.1.2,<1.2.0a0'
-    aws-c-http: '>=1.2.0,<1.3.0a0'
-    aws-c-common: '>=1.0.6,<1.1.0a0'
   url: https://conda.anaconda.org/conda-forge/win-64/aws-c-mqtt-1.0.0-hf61754d_3.conda
   hash:
     md5: 61ba82d7953c76f7ae4e2f7148261324
@@ -1182,15 +1182,15 @@ package:
   manager: conda
   platform: win-64
   dependencies:
+    aws-c-auth: '>=1.0.4,<1.1.0a0'
+    aws-c-cal: '>=1.0.0,<1.1.0a0'
+    aws-c-common: '>=1.0.5,<1.1.0a0'
+    aws-c-http: '>=1.2.0,<1.3.0a0'
+    aws-c-io: '>=1.1.2,<1.2.0a0'
+    aws-checksums: '>=1.0.1,<1.0.2.0a0'
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
-    aws-c-http: '>=1.2.0,<1.3.0a0'
-    aws-checksums: '>=1.0.1,<1.0.2.0a0'
-    aws-c-auth: '>=1.0.4,<1.1.0a0'
-    aws-c-io: '>=1.1.2,<1.2.0a0'
-    aws-c-common: '>=1.0.5,<1.1.0a0'
-    aws-c-cal: '>=1.0.0,<1.1.0a0'
   url: https://conda.anaconda.org/conda-forge/win-64/aws-c-s3-1.5.2-h3c7e0b5_1.conda
   hash:
     md5: 3af31f93b15c7ea768bb36b7ab163fc8
@@ -1242,10 +1242,10 @@ package:
   manager: conda
   platform: win-64
   dependencies:
+    aws-c-common: '>=1.0.7,<1.1.0a0'
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35211'
-    ucrt: '>=10.0.20348.0'
-    aws-c-common: '>=1.0.7,<1.1.0a0'
   url: https://conda.anaconda.org/conda-forge/win-64/aws-c-sdkutils-1.0.1-hd4bb2b8_1.conda
   hash:
     md5: 32387816cf11c380677d87b925e516b5
@@ -1297,10 +1297,10 @@ package:
   manager: conda
   platform: win-64
   dependencies:
+    aws-c-common: '>=1.0.7,<1.1.0a0'
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35211'
-    ucrt: '>=10.0.20348.0'
-    aws-c-common: '>=1.0.7,<1.1.0a0'
   url: https://conda.anaconda.org/conda-forge/win-64/aws-checksums-1.0.1-hd4bb2b8_2.conda
   hash:
     md5: 1936f9a873628de9dda8c2c6c67f6bae
@@ -1379,18 +1379,18 @@ package:
   manager: conda
   platform: win-64
   dependencies:
+    aws-c-auth: '>=1.0.4,<1.1.0a0'
+    aws-c-cal: '>=1.0.0,<1.1.0a0'
+    aws-c-common: '>=1.0.6,<1.1.0a0'
+    aws-c-event-stream: '>=1.0.0,<1.1.0a0'
+    aws-c-http: '>=1.2.0,<1.3.0a0'
+    aws-c-io: '>=1.1.2,<1.2.0a0'
+    aws-c-mqtt: '>=1.0.0,<1.1.0a0'
+    aws-c-s3: '>=1.5.2,<1.6.0a0'
+    aws-c-sdkutils: '>=1.0.1,<1.1.0a0'
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
-    aws-c-sdkutils: '>=1.0.1,<1.1.0a0'
-    aws-c-auth: '>=1.0.4,<1.1.0a0'
-    aws-c-io: '>=1.1.2,<1.2.0a0'
-    aws-c-common: '>=1.0.6,<1.1.0a0'
-    aws-c-cal: '>=1.0.0,<1.1.0a0'
-    aws-c-http: '>=1.2.0,<1.3.0a0'
-    aws-c-s3: '>=1.5.2,<1.6.0a0'
-    aws-c-mqtt: '>=1.0.0,<1.1.0a0'
-    aws-c-event-stream: '>=1.0.0,<1.1.0a0'
   url: https://conda.anaconda.org/conda-forge/win-64/aws-crt-cpp-0.43.9-h34aa7ac_2.conda
   hash:
     md5: 2af34bf02c4d91c995bda01d07d71c45
@@ -1459,13 +1459,13 @@ package:
   manager: conda
   platform: win-64
   dependencies:
+    aws-c-common: '>=1.0.6,<1.1.0a0'
+    aws-c-event-stream: '>=1.0.0,<1.1.0a0'
+    aws-crt-cpp: '>=0.43.9,<0.43.10.0a0'
+    libzlib: '>=1.3.2,<2.0a0'
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
-    aws-c-event-stream: '>=1.0.0,<1.1.0a0'
-    libzlib: '>=1.3.2,<2.0a0'
-    aws-crt-cpp: '>=0.43.9,<0.43.10.0a0'
-    aws-c-common: '>=1.0.6,<1.1.0a0'
   url: https://conda.anaconda.org/conda-forge/win-64/aws-sdk-cpp-1.11.931-h46cf49c_1.conda
   hash:
     md5: 4ec38d2efc1741b7784e20cfb4750959
@@ -1852,8 +1852,8 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    python: ''
     backports: ''
+    python: ''
   url: https://conda.anaconda.org/conda-forge/noarch/backports.tarfile-1.2.0-pyhcf101f3_2.conda
   hash:
     md5: bea46844deb274b2cc2a3a941745fa73
@@ -2393,9 +2393,9 @@ package:
   manager: conda
   platform: win-64
   dependencies:
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
   url: https://conda.anaconda.org/conda-forge/win-64/c-ares-1.34.9-h6a83c73_0.conda
   hash:
     md5: 2b4ceeec3389b14175539fdaaaee8c55
@@ -2882,12 +2882,12 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    python: ''
-    vc: '>=14.3,<15'
-    vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
     _python_abi3_support: 1.*
     cpython: '>=3.9'
+    python: ''
+    ucrt: '>=10.0.20348.0'
+    vc: '>=14.3,<15'
+    vc14_runtime: '>=14.44.35208'
   url: https://conda.anaconda.org/conda-forge/win-64/charset-normalizer-3.5.3-hdf863ae_0.conda
   hash:
     md5: 43df0e8fdf86c2a0de37645f5780c842
@@ -3424,10 +3424,10 @@ package:
   dependencies:
     numpy: '>=2.0'
     python: ''
+    python_abi: 3.14.*
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35211'
-    ucrt: '>=10.0.20348.0'
-    python_abi: 3.14.*
   url: https://conda.anaconda.org/conda-forge/win-64/contourpy-1.4.0-py314h81e69a0_3.conda
   hash:
     md5: 7d2ff1c23374152eb2cf663f21ac1b0a
@@ -3687,10 +3687,10 @@ package:
   platform: win-64
   dependencies:
     python: ''
+    python_abi: 3.14.*
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
-    python_abi: 3.14.*
   url: https://conda.anaconda.org/conda-forge/win-64/debugpy-1.8.22-py314hb98de8c_1.conda
   hash:
     md5: a88321c47e0dec8ab7ba4c7d3a984e17
@@ -3847,10 +3847,10 @@ package:
     python_abi: 3.14.*
     setuptools: ''
     urllib3: '>=2.2.2'
-  url: https://conda.anaconda.org/conda-forge/osx-arm64/dulwich-1.2.22-py314h16a00f7_0.conda
+  url: https://conda.anaconda.org/conda-forge/osx-arm64/dulwich-1.2.22-py314h16a00f7_1.conda
   hash:
-    md5: d89601bf24979454c27e2c993ea0c7be
-    sha256: 5a5fe0f941fc3cc32009407ecd87428649cca0f8e7e10df1a44694d43e283552
+    md5: 3202792b2b762349f24a908c0a45c495
+    sha256: 23a31ac6cceb1b217df7a2c654cdcbda6cb77315abedece534aa73c92826c935
   category: main
   optional: false
 - name: dulwich
@@ -3859,12 +3859,12 @@ package:
   platform: win-64
   dependencies:
     python: ''
-    urllib3: '>=2.2.2'
+    python_abi: 3.14.*
     setuptools: ''
+    ucrt: '>=10.0.20348.0'
+    urllib3: '>=2.2.2'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35211'
-    ucrt: '>=10.0.20348.0'
-    python_abi: 3.14.*
   url: https://conda.anaconda.org/conda-forge/win-64/dulwich-1.2.22-py314h4ff6afe_1.conda
   hash:
     md5: 8bd75008cf300c4809fc3973880deb71
@@ -3930,13 +3930,13 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    python: ''
     appdirs: ''
     click: '>=5.1'
+    conda-package-streaming: ''
     filelock: ''
     packaging: '>=22'
+    python: ''
     requests: '>=2'
-    conda-package-streaming: ''
   url: https://conda.anaconda.org/conda-forge/noarch/ensureconda-1.8.0-pyhc364b38_0.conda
   hash:
     md5: bc744eacea11dd89f8b7c40ef0c520eb
@@ -4345,10 +4345,10 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    font-ttf-ubuntu: ''
-    font-ttf-inconsolata: ''
     font-ttf-dejavu-sans-mono: ''
+    font-ttf-inconsolata: ''
     font-ttf-source-code-pro: ''
+    font-ttf-ubuntu: ''
   url: https://conda.anaconda.org/conda-forge/noarch/fonts-conda-forge-1-hc364b38_1.conda
   hash:
     md5: a7970cd949a077b7cb9696379d338681
@@ -4410,13 +4410,13 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    python: ''
     brotli: ''
     munkres: ''
+    python: ''
+    python_abi: 3.14.*
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35211'
-    ucrt: '>=10.0.20348.0'
-    python_abi: 3.14.*
   url: https://conda.anaconda.org/conda-forge/win-64/fonttools-4.69.1-py314hf7b817b_1.conda
   hash:
     md5: 81a5d5b591d6374ef54afd2d91fbf55a
@@ -4778,8 +4778,8 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    python: ''
     gitdb: '>=4.0.1,<5'
+    python: ''
     typing_extensions: '>=3.10.0.2'
   url: https://conda.anaconda.org/conda-forge/noarch/gitpython-3.2.1-pyh5ded981_0.conda
   hash:
@@ -4862,9 +4862,9 @@ package:
   manager: conda
   platform: win-64
   dependencies:
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
   url: https://conda.anaconda.org/conda-forge/win-64/graphite2-1.3.15-h5112557_1.conda
   hash:
     md5: 79538e7a7bc024084eda5989f73fde35
@@ -4970,9 +4970,9 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    python: ''
-    hyperframe: '>=6.1,<7'
     hpack: '>=4.2,<5'
+    hyperframe: '>=6.1,<7'
+    python: ''
   url: https://conda.anaconda.org/conda-forge/noarch/h2-4.4.1-pyhcf101f3_0.conda
   hash:
     md5: e652ac7756069c456d0da2a922cd7df5
@@ -5184,12 +5184,12 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    python: ''
-    h11: '>=0.16'
-    h2: '>=3,<5'
-    sniffio: 1.*
     anyio: '>=4.0,<5.0'
     certifi: ''
+    h11: '>=0.16'
+    h2: '>=3,<5'
+    python: ''
+    sniffio: 1.*
   url: https://conda.anaconda.org/conda-forge/noarch/httpcore-1.0.9-pyh29332c3_0.conda
   hash:
     md5: 4f14640d58e2cc0aa0819d9d8ba125bb
@@ -5350,9 +5350,9 @@ package:
   manager: conda
   platform: win-64
   dependencies:
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
   url: https://conda.anaconda.org/conda-forge/win-64/icu-78.3-h5112557_2.conda
   hash:
     md5: e596942e8ee6ee17fdcf1e6a77757a66
@@ -5384,15 +5384,15 @@ package:
   category: main
   optional: false
 - name: idna
-  version: '3.20'
+  version: '3.21'
   manager: conda
   platform: osx-arm64
   dependencies:
     python: '>=3.11'
-  url: https://conda.anaconda.org/conda-forge/noarch/idna-3.20-pyh5ded981_0.conda
+  url: https://conda.anaconda.org/conda-forge/noarch/idna-3.21-pyh5ded981_0.conda
   hash:
-    md5: ee73be987f9de9ea5c2fdaeefa7b6491
-    sha256: e044b1ec829e2e24f971fa3f3408eb26f1db836e521a58f08b0fd9a03fee47be
+    md5: c2d55b698425d36ce568b03a8398ced5
+    sha256: ec6a2dfb061a2a486adf44cf5d1af2dfd80459f2ad55d91c8ce1fe6957f8178f
   category: main
   optional: false
 - name: idna
@@ -5732,6 +5732,7 @@ package:
   platform: win-64
   dependencies:
     __win: ''
+    colorama: '>=0.4.4'
     ipython_pygments_lexers: '>=1.0.0'
     jedi: '>=0.18.2'
     matplotlib-inline: '>=0.1.6'
@@ -5742,7 +5743,6 @@ package:
     stack_data: '>=0.6.0'
     traitlets: '>=5.13.0'
     typing_extensions: '>=4.6'
-    colorama: '>=0.4.4'
   url: https://conda.anaconda.org/conda-forge/noarch/ipython-9.19.1-pyhe2676ad_0.conda
   hash:
     md5: 384e4a3869fa7f42e186b8e5fea9aff2
@@ -5793,8 +5793,8 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    python: ''
     pygments: ''
+    python: ''
   url: https://conda.anaconda.org/conda-forge/noarch/ipython_pygments_lexers-1.2.0-pyh5ded981_0.conda
   hash:
     md5: 1f7299a3ece08f8b817a329fb732fa37
@@ -5965,8 +5965,8 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    python: ''
     more-itertools: ''
+    python: ''
   url: https://conda.anaconda.org/conda-forge/noarch/jaraco.classes-3.4.0-pyhcf101f3_3.conda
   hash:
     md5: d59568bad316413c89831456e691de29
@@ -6017,8 +6017,8 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    python: ''
     backports.tarfile: ''
+    python: ''
   url: https://conda.anaconda.org/conda-forge/noarch/jaraco.context-6.1.2-pyhcf101f3_0.conda
   hash:
     md5: b9d2b1ffa307961f6bb7d83c8ba8a8be
@@ -6069,8 +6069,8 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    python: ''
     more-itertools: ''
+    python: ''
   url: https://conda.anaconda.org/conda-forge/noarch/jaraco.functools-4.6.0-pyhcf101f3_0.conda
   hash:
     md5: 8665b873062a31a90b563bf493f9fb2c
@@ -6121,8 +6121,8 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    python: ''
     parso: '>=0.8.7,<0.9.0'
+    python: ''
   url: https://conda.anaconda.org/conda-forge/noarch/jedi-0.20.1-pyh5ded981_0.conda
   hash:
     md5: 040e99e896e84cc7bdc0246619083931
@@ -6237,8 +6237,8 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    python: ''
     cloudpickle: '>=3.0'
+    python: ''
   url: https://conda.anaconda.org/conda-forge/noarch/joblib-1.6.0-pyhcf101f3_0.conda
   hash:
     md5: 4ebc70ef1af2e21cdc8edb1bfa1ec28d
@@ -6525,11 +6525,11 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    jsonschema: '>=4.26.0,<4.26.1.0a0'
     fqdn: ''
     idna: ''
     isoduration: ''
     jsonpointer: '>1.13'
+    jsonschema: '>=4.26.0,<4.26.1.0a0'
     rfc3339-validator: ''
     rfc3986-validator: '>0.1.0'
     rfc3987-syntax: '>=1.1.0'
@@ -6776,9 +6776,9 @@ package:
   platform: win-64
   dependencies:
     __win: ''
-    pywin32: ''
     platformdirs: '>=2.5'
     python: ''
+    pywin32: ''
     traitlets: '>=5.3'
   url: https://conda.anaconda.org/conda-forge/noarch/jupyter_core-5.9.1-pyh6dadd2b_0.conda
   hash:
@@ -7458,10 +7458,10 @@ package:
   platform: win-64
   dependencies:
     python: ''
+    python_abi: 3.14.*
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35211'
-    ucrt: '>=10.0.20348.0'
-    python_abi: 3.14.*
   url: https://conda.anaconda.org/conda-forge/win-64/kiwisolver-1.5.1-py314h81e69a0_5.conda
   hash:
     md5: c4aaa182a0bbc6ac16c862ed4daecebb
@@ -8544,13 +8544,13 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    vc: '>=14.3,<15'
-    vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
-    llvm-openmp: '>=23.1.6'
     libxml2: ''
     libxml2-16: '>=2.15.4'
     libzlib: '>=1.3.2,<2.0a0'
+    llvm-openmp: '>=23.1.6'
+    ucrt: '>=10.0.20348.0'
+    vc: '>=14.3,<15'
+    vc14_runtime: '>=14.44.35208'
     zstd: '>=1.5.7,<1.6.0a0'
   url: https://conda.anaconda.org/conda-forge/win-64/libclang13-23.1.6-default_h9959247_0.conda
   hash:
@@ -8603,9 +8603,9 @@ package:
   manager: conda
   platform: win-64
   dependencies:
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35211'
-    ucrt: '>=10.0.20348.0'
   url: https://conda.anaconda.org/conda-forge/win-64/libcrc32c-1.1.2-he7359fe_1.conda
   hash:
     md5: 3c12f3c17053a624283c35ee0bf9e3cc
@@ -9321,14 +9321,14 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    vc: '>=14.3,<15'
-    vc14_runtime: '>=14.44.35211'
-    ucrt: '>=10.0.20348.0'
     libffi: '>=3.7.0,<3.8.0a0'
     libiconv: '>=1.18,<2.0a0'
-    pcre2: '>=10.49,<10.50.0a0'
-    libzlib: '>=1.3.2,<2.0a0'
     libintl: '>=0.22.5,<1.0a0'
+    libzlib: '>=1.3.2,<2.0a0'
+    pcre2: '>=10.49,<10.50.0a0'
+    ucrt: '>=10.0.20348.0'
+    vc: '>=14.3,<15'
+    vc14_runtime: '>=14.44.35211'
   url: https://conda.anaconda.org/conda-forge/win-64/libglib-2.90.2-h7c262e9_0.conda
   hash:
     md5: 6592b6f16ba5fa25a1b7c5a4e6560d1b
@@ -9452,16 +9452,16 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    vc: '>=14.3,<15'
-    vc14_runtime: '>=14.44.35211'
-    ucrt: '>=10.0.20348.0'
-    libzlib: '>=1.3.2,<2.0a0'
-    libcurl: '>=8.23.0,<9.0a0'
-    libprotobuf: '>=7.35.1,<7.35.2.0a0'
     libabseil: '*'
+    libcrc32c: '>=1.1,<2.0a0'
+    libcurl: '>=8.23.0,<9.0a0'
     libgrpc: '>=1.85.4,<1.86.0a0'
     libopentelemetry-cpp: '>=1.30.0,<1.31.0a0'
-    libcrc32c: '>=1.1,<2.0a0'
+    libprotobuf: '>=7.35.1,<7.35.2.0a0'
+    libzlib: '>=1.3.2,<2.0a0'
+    ucrt: '>=10.0.20348.0'
+    vc: '>=14.3,<15'
+    vc14_runtime: '>=14.44.35211'
   url: https://conda.anaconda.org/conda-forge/win-64/libgoogle-cloud-3.14.2-hd64e1af_0.conda
   hash:
     md5: 6470c060d98c2be466f534bee8a966fd
@@ -9534,17 +9534,17 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    libgoogle-cloud: '>=3.14.2,<3.15.0a0'
     libabseil: '*'
     libcrc32c: '>=1.1,<2.0a0'
     libcurl: '>=8.23.0,<9.0a0'
-    vc: '>=14.3,<15'
-    vc14_runtime: '>=14.44.35211'
-    ucrt: '>=10.0.20348.0'
-    libzlib: '>=1.3.2,<2.0a0'
-    libprotobuf: '>=7.35.1,<7.35.2.0a0'
+    libgoogle-cloud: '>=3.14.2,<3.15.0a0'
     libgrpc: '>=1.85.4,<1.86.0a0'
     libopentelemetry-cpp: '>=1.30.0,<1.31.0a0'
+    libprotobuf: '>=7.35.1,<7.35.2.0a0'
+    libzlib: '>=1.3.2,<2.0a0'
+    ucrt: '>=10.0.20348.0'
+    vc: '>=14.3,<15'
+    vc14_runtime: '>=14.44.35211'
   url: https://conda.anaconda.org/conda-forge/win-64/libgoogle-cloud-storage-3.14.2-he1f485d_0.conda
   hash:
     md5: ec0ab3df88f006b7a3f1cdc3d7a39d7a
@@ -10035,11 +10035,11 @@ package:
   manager: conda
   platform: win-64
   dependencies:
+    lz4-c: '>=1.11.1,<1.12.0a0'
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
     zstd: '>=1.5.7,<1.6.0a0'
-    lz4-c: '>=1.11.1,<1.12.0a0'
   url: https://conda.anaconda.org/conda-forge/win-64/libnanoarrow-0.9.0-h70b10ad_6.conda
   hash:
     md5: 56ce244785e146573d5a376f0ae12b33
@@ -10389,10 +10389,10 @@ package:
   manager: conda
   platform: win-64
   dependencies:
+    libzlib: '>=1.3.2,<2.0a0'
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
-    libzlib: '>=1.3.2,<2.0a0'
   url: https://conda.anaconda.org/conda-forge/win-64/libpng-1.6.59-hdc8cecf_0.conda
   hash:
     md5: 05145e03eb7b7f4ad2e0575454061c87
@@ -10512,10 +10512,10 @@ package:
   manager: conda
   platform: win-64
   dependencies:
+    icu: '>=78.3,<79.0a0'
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
-    icu: '>=78.3,<79.0a0'
   url: https://conda.anaconda.org/conda-forge/win-64/libpsl-0.23.1-h9b16d47_1.conda
   hash:
     md5: 39cdf8c4f59e4d253cfa8091c8b3d7de
@@ -10599,13 +10599,13 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    vc: '>=14.3,<15'
-    vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
-    libharfbuzz: '>=14.2.1'
+    fribidi: '>=1.0.16,<2.0a0'
     libfreetype: '>=2.14.3'
     libfreetype6: '>=2.14.3'
-    fribidi: '>=1.0.16,<2.0a0'
+    libharfbuzz: '>=14.2.1'
+    ucrt: '>=10.0.20348.0'
+    vc: '>=14.3,<15'
+    vc14_runtime: '>=14.44.35208'
   url: https://conda.anaconda.org/conda-forge/win-64/libraqm-0.11.0-h50d6d30_0.conda
   hash:
     md5: df92be5685f712989830bdb7ee39383a
@@ -10712,9 +10712,9 @@ package:
   manager: conda
   platform: win-64
   dependencies:
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
   url: https://conda.anaconda.org/conda-forge/win-64/libsodium-1.0.22-h6a83c73_3.conda
   hash:
     md5: 44aa173fe5fec2e3ba2f884cf90253c6
@@ -10938,12 +10938,12 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    vc: '>=14.3,<15'
-    vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
+    libevent: '>=2.1.13,<2.1.14.0a0'
     libzlib: '>=1.3.2,<2.0a0'
     openssl: '>=3.5.9,<4.0a0'
-    libevent: '>=2.1.13,<2.1.14.0a0'
+    ucrt: '>=10.0.20348.0'
+    vc: '>=14.3,<15'
+    vc14_runtime: '>=14.44.35208'
   url: https://conda.anaconda.org/conda-forge/win-64/libthrift-0.25.0-hc2b6023_3.conda
   hash:
     md5: 6fcb5e423a69cf975107cf2660efd084
@@ -11115,9 +11115,9 @@ package:
   manager: conda
   platform: win-64
   dependencies:
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35211'
-    ucrt: '>=10.0.20348.0'
   url: https://conda.anaconda.org/conda-forge/win-64/libvulkan-loader-1.4.363.0-h477610d_0.conda
   hash:
     md5: e30f21a957e9dc31f47d592830062fb9
@@ -11585,15 +11585,15 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    python: ''
-    vc: '>=14.3,<15'
-    vc14_runtime: '>=14.44.35211'
-    ucrt: '>=10.0.20348.0'
-    libxslt: '>=1.1.45,<2.0a0'
     libxml2: ''
     libxml2-16: '>=2.15.4'
+    libxslt: '>=1.1.45,<2.0a0'
     libzlib: '>=1.3.2,<2.0a0'
+    python: ''
     python_abi: 3.14.*
+    ucrt: '>=10.0.20348.0'
+    vc: '>=14.3,<15'
+    vc14_runtime: '>=14.44.35211'
   url: https://conda.anaconda.org/conda-forge/win-64/lxml-6.2.1-py314h83c276f_0.conda
   hash:
     md5: a687469471305167296bc82532e482f0
@@ -11644,9 +11644,9 @@ package:
   manager: conda
   platform: win-64
   dependencies:
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
   url: https://conda.anaconda.org/conda-forge/win-64/lz4-c-1.11.1-h6a83c73_0.conda
   hash:
     md5: f3ca617a13c94f0c16ce6ba6f305f6cb
@@ -11714,10 +11714,10 @@ package:
   platform: win-64
   dependencies:
     python: ''
+    python_abi: 3.14.*
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
-    python_abi: 3.14.*
   url: https://conda.anaconda.org/conda-forge/win-64/markupsafe-3.0.4-py314h9aa99d3_5.conda
   hash:
     md5: d64bba6dd2870a65ac3bc3851d2211ee
@@ -12118,10 +12118,10 @@ package:
   platform: win-64
   dependencies:
     python: ''
+    python_abi: 3.14.*
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
-    python_abi: 3.14.*
   url: https://conda.anaconda.org/conda-forge/win-64/msgpack-python-1.2.4-py314hf309875_1.conda
   hash:
     md5: f2f110d66069e2e484cd612a8ea9fd2f
@@ -12277,10 +12277,10 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    python: ''
     jupyter_client: '>=7.0.0'
     jupyter_core: '>=5.4'
     nbformat: '>=5.2.0'
+    python: ''
     traitlets: '>=5.13'
   url: https://conda.anaconda.org/conda-forge/noarch/nbclient-0.11.0-pyhcf101f3_1.conda
   hash:
@@ -12648,8 +12648,8 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    jupyter_server: '>=2.19.0,<3'
     jupyter-builder: '>=1.0.2,<2'
+    jupyter_server: '>=2.19.0,<3'
     jupyterlab: '>=4.6.7,<4.7'
     jupyterlab_server: '>=2.28.0,<3'
     notebook-shim: '>=0.2,<0.3'
@@ -12841,14 +12841,14 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    python: ''
-    vc: '>=14.3,<15'
-    vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
-    python_abi: 3.14.*
-    liblapack: '>=3.9.0,<4.0a0'
     libblas: '>=3.9.0,<4.0a0'
     libcblas: '>=3.9.0,<4.0a0'
+    liblapack: '>=3.9.0,<4.0a0'
+    python: ''
+    python_abi: 3.14.*
+    ucrt: '>=10.0.20348.0'
+    vc: '>=14.3,<15'
+    vc14_runtime: '>=14.44.35208'
   url: https://conda.anaconda.org/conda-forge/win-64/numpy-2.5.5-py314h02f10f6_1.conda
   hash:
     md5: 02b823cc8bb56282ae89b1a7236adb99
@@ -12908,12 +12908,12 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    vc: '>=14.3,<15'
-    vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
     libpng: '>=1.6.58,<1.7.0a0'
     libtiff: '>=4.7.2,<4.8.0a0'
     libzlib: '>=1.3.2,<2.0a0'
+    ucrt: '>=10.0.20348.0'
+    vc: '>=14.3,<15'
+    vc14_runtime: '>=14.44.35208'
   url: https://conda.anaconda.org/conda-forge/win-64/openjpeg-2.5.4-h90fa87c_2.conda
   hash:
     md5: d9b2cb1079cf59651722c09aa3a9f840
@@ -13057,16 +13057,16 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    tzdata: ''
-    vc: '>=14.3,<15'
-    vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
+    libabseil: '*'
     libprotobuf: '>=7.35.1,<7.35.2.0a0'
+    libzlib: '>=1.3.2,<2.0a0'
     lz4-c: '>=1.11.1,<1.12.0a0'
     snappy: '>=1.3.1,<1.4.0a0'
+    tzdata: ''
+    ucrt: '>=10.0.20348.0'
+    vc: '>=14.3,<15'
+    vc14_runtime: '>=14.44.35208'
     zstd: '>=1.5.7,<1.6.0a0'
-    libzlib: '>=1.3.2,<2.0a0'
-    libabseil: '*'
   url: https://conda.anaconda.org/conda-forge/win-64/orc-2.3.1-h7d36ef4_4.conda
   hash:
     md5: 965353ee6027575aebf2eab4db356ac3
@@ -13232,14 +13232,14 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    python: ''
     numpy: '>=1.25,<3'
+    python: ''
     python-dateutil: '>=2.9.0'
     python-tzdata: ''
+    python_abi: 3.14.*
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35211'
-    ucrt: '>=10.0.20348.0'
-    python_abi: 3.14.*
   url: https://conda.anaconda.org/conda-forge/win-64/pandas-3.1.2-np2py314hb3107e3_0.conda
   hash:
     md5: 22774af6996bd4843eec944261e64f1b
@@ -13570,20 +13570,20 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    python: ''
-    vc: '>=14.3,<15'
-    vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
-    openjpeg: '>=2.5.4,<3.0a0'
+    lcms2: '>=2.20,<3.0a0'
     libfreetype: '>=2.14.3'
     libfreetype6: '>=2.14.3'
-    lcms2: '>=2.20,<3.0a0'
     libjpeg-turbo: '>=3.2.1,<4.0a0'
-    libwebp-base: '>=1.6.0,<2.0a0'
-    tk: '>=8.6.13,<8.7.0a0'
     libtiff: '>=4.7.2,<4.8.0a0'
-    zlib-ng: '>=2.3.3,<2.4.0a0'
+    libwebp-base: '>=1.6.0,<2.0a0'
+    openjpeg: '>=2.5.4,<3.0a0'
+    python: ''
     python_abi: 3.14.*
+    tk: '>=8.6.13,<8.7.0a0'
+    ucrt: '>=10.0.20348.0'
+    vc: '>=14.3,<15'
+    vc14_runtime: '>=14.44.35208'
+    zlib-ng: '>=2.3.3,<2.4.0a0'
   url: https://conda.anaconda.org/conda-forge/win-64/pillow-13.0.0-py314h6acc0e1_1.conda
   hash:
     md5: dda180f65122df7d8cb3a4a4f0da5389
@@ -13622,9 +13622,9 @@ package:
   manager: conda
   platform: win-64
   dependencies:
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
   url: https://conda.anaconda.org/conda-forge/win-64/pixman-0.46.4-h5112557_3.conda
   hash:
     md5: 27c5be39d9e4d25fe85b89a069360d1e
@@ -13982,10 +13982,10 @@ package:
   platform: win-64
   dependencies:
     python: ''
+    python_abi: 3.14.*
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
-    python_abi: 3.14.*
   url: https://conda.anaconda.org/conda-forge/win-64/psutil-7.2.2-py314hc5dbbe4_4.conda
   hash:
     md5: 7dc227034253ec5c34319011d15d28c7
@@ -14412,11 +14412,11 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    typing-inspection: '>=0.4.4'
-    typing_extensions: '>=4.16.0'
-    python: ''
     annotated-types: '>=0.6.0'
     pydantic-core: 2.50.5
+    python: ''
+    typing-inspection: '>=0.4.4'
+    typing_extensions: '>=4.16.0'
   url: https://conda.anaconda.org/conda-forge/noarch/pydantic-2.14.4-pyh5ded981_0.conda
   hash:
     md5: 7d1c1c1a2f13cdd32eb4fafbef4d2ce7
@@ -14475,11 +14475,11 @@ package:
   platform: win-64
   dependencies:
     python: ''
+    python_abi: 3.14.*
     typing-extensions: '>=4.16.0'
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
-    python_abi: 3.14.*
   url: https://conda.anaconda.org/conda-forge/win-64/pydantic-core-2.50.5-py314h4ff6afe_0.conda
   hash:
     md5: 4187500ab749c5ad7354bdab90be4bb5
@@ -14695,17 +14695,17 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    python: ''
-    qt6-main: '>=6.12.1,<7.0a0'
-    vc: '>=14.3,<15'
-    vc14_runtime: '>=14.44.35211'
-    ucrt: '>=10.0.20348.0'
-    python_abi: 3.14.*
     libclang13: '>=23.1.6'
-    libxslt: '>=1.1.45,<2.0a0'
+    libvulkan-loader: '>=1.4.363.0,<2.0a0'
     libxml2: ''
     libxml2-16: '>=2.15.4'
-    libvulkan-loader: '>=1.4.363.0,<2.0a0'
+    libxslt: '>=1.1.45,<2.0a0'
+    python: ''
+    python_abi: 3.14.*
+    qt6-main: '>=6.12.1,<7.0a0'
+    ucrt: '>=10.0.20348.0'
+    vc: '>=14.3,<15'
+    vc14_runtime: '>=14.44.35211'
   url: https://conda.anaconda.org/conda-forge/win-64/pyside6-6.12.1-py314h01b8a42_0.conda
   hash:
     md5: f337b359b1b92aec6be50bf6b3ee610f
@@ -15004,11 +15004,11 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    python: ''
     colorama: ''
     importlib-metadata: '>=4.6'
     packaging: '>=24.0'
     pyproject_hooks: ''
+    python: ''
     tomli: '>=1.1.0'
   url: https://conda.anaconda.org/conda-forge/noarch/python-build-1.6.1-pyhc364b38_0.conda
   hash:
@@ -15112,8 +15112,8 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    python: ''
     filelock: '>=3.16.1'
+    python: ''
   url: https://conda.anaconda.org/conda-forge/noarch/python-discovery-1.9.9-pyh5ded981_0.conda
   hash:
     md5: fc381fbe0c29a27b2b754840ce65319e
@@ -15418,10 +15418,10 @@ package:
   platform: win-64
   dependencies:
     python: ''
+    python_abi: 3.14.*
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
-    python_abi: 3.14.*
   url: https://conda.anaconda.org/conda-forge/win-64/pywin32-312-py314hf700ef7_2.conda
   hash:
     md5: 9857b7fee277b536d66781180d3b2204
@@ -15510,11 +15510,11 @@ package:
   platform: win-64
   dependencies:
     python: ''
-    yaml: '>=0.2.5,<0.3.0a0'
+    python_abi: 3.14.*
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
-    python_abi: 3.14.*
+    yaml: '>=0.2.5,<0.3.0a0'
   url: https://conda.anaconda.org/conda-forge/win-64/pyyaml-6.0.3-py314h9aa99d3_4.conda
   hash:
     md5: 2c0074cba3087453a72aaf079e441883
@@ -15578,13 +15578,13 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    python: ''
-    vc: '>=14.3,<15'
-    vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
-    zeromq: '>=4.3.5,<4.3.6.0a0'
     _python_abi3_support: 1.*
     cpython: '>=3.12'
+    python: ''
+    ucrt: '>=10.0.20348.0'
+    vc: '>=14.3,<15'
+    vc14_runtime: '>=14.44.35208'
+    zeromq: '>=4.3.5,<4.3.6.0a0'
   url: https://conda.anaconda.org/conda-forge/win-64/pyzmq-27.3.0-py312h49eda97_1.conda
   hash:
     md5: a99098ce48abc72ce5b2f5ce4639785a
@@ -15716,29 +15716,29 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    vc: '>=14.3,<15'
-    vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
-    libbrotlicommon: '>=1.2.1,<1.3.0a0'
-    libbrotlienc: '>=1.2.1,<1.3.0a0'
-    libbrotlidec: '>=1.2.1,<1.3.0a0'
-    icu: '>=78.3,<79.0a0'
-    libglib: '>=2.90.1,<3.0a0'
-    zstd: '>=1.5.7,<1.6.0a0'
     double-conversion: '>=3.4.0,<3.5.0a0'
+    icu: '>=78.3,<79.0a0'
     krb5: '>=1.22.2,<1.23.0a0'
-    libpng: '>=1.6.59,<1.7.0a0'
-    libvulkan-loader: '>=1.4.357.0,<2.0a0'
-    libtiff: '>=4.7.2,<4.8.0a0'
-    openssl: '>=3.5.9,<4.0a0'
-    libharfbuzz: '>=15.0.0'
-    libwebp-base: '>=1.6.0,<2.0a0'
-    libzlib: '>=1.3.2,<2.0a0'
-    libsqlite: '>=3.54.1,<4.0a0'
-    libjpeg-turbo: '>=3.2.1,<4.0a0'
+    libbrotlicommon: '>=1.2.1,<1.3.0a0'
+    libbrotlidec: '>=1.2.1,<1.3.0a0'
+    libbrotlienc: '>=1.2.1,<1.3.0a0'
     libfreetype: '>=2.14.3'
     libfreetype6: '>=2.14.3'
+    libglib: '>=2.90.1,<3.0a0'
+    libharfbuzz: '>=15.0.0'
+    libjpeg-turbo: '>=3.2.1,<4.0a0'
+    libpng: '>=1.6.59,<1.7.0a0'
+    libsqlite: '>=3.54.1,<4.0a0'
+    libtiff: '>=4.7.2,<4.8.0a0'
+    libvulkan-loader: '>=1.4.357.0,<2.0a0'
+    libwebp-base: '>=1.6.0,<2.0a0'
+    libzlib: '>=1.3.2,<2.0a0'
+    openssl: '>=3.5.9,<4.0a0'
     pcre2: '>=10.49,<10.50.0a0'
+    ucrt: '>=10.0.20348.0'
+    vc: '>=14.3,<15'
+    vc14_runtime: '>=14.44.35208'
+    zstd: '>=1.5.7,<1.6.0a0'
   url: https://conda.anaconda.org/conda-forge/win-64/qt6-main-6.12.1-pl5321h14eea68_0.conda
   hash:
     md5: f9457ae88e74433f1c7cece793ef275b
@@ -15946,10 +15946,10 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    python: ''
     certifi: '>=2023.5.7'
     charset-normalizer: '>=2,<4'
     idna: '>=2.5,<4'
+    python: ''
     urllib3: '>=1.26,<3'
   url: https://conda.anaconda.org/conda-forge/noarch/requests-2.34.2-pyhcf101f3_0.conda
   hash:
@@ -16140,8 +16140,8 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    python: ''
     lark: '>=1.2.2'
+    python: ''
   url: https://conda.anaconda.org/conda-forge/noarch/rfc3987-syntax-1.1.0-pyhe01879c_1.conda
   hash:
     md5: 7234f99325263a5af6d4cd195035e8f2
@@ -16197,10 +16197,10 @@ package:
   platform: win-64
   dependencies:
     python: ''
+    python_abi: 3.14.*
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35211'
-    ucrt: '>=10.0.20348.0'
-    python_abi: 3.14.*
   url: https://conda.anaconda.org/conda-forge/win-64/rpds-py-2026.9.1-py314h4ff6afe_1.conda
   hash:
     md5: 4fc3ae639022343f47c5822885821ab5
@@ -16308,10 +16308,10 @@ package:
   platform: win-64
   dependencies:
     python: ''
+    python_abi: 3.14.*
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
-    python_abi: 3.14.*
   url: https://conda.anaconda.org/conda-forge/win-64/ruamel.yaml.clib-0.2.15-py314hc5dbbe4_6.conda
   hash:
     md5: e935acaa618f41bf794955be91260244
@@ -16414,16 +16414,16 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    python: ''
-    numpy: '>=1.25,<3'
-    scipy: '>=1.10.0'
     joblib: '>=1.4.0'
-    threadpoolctl: '>=3.5.0'
     narwhals: '>=2.0.1'
+    numpy: '>=1.25,<3'
+    python: ''
+    python_abi: 3.14.*
+    scipy: '>=1.10.0'
+    threadpoolctl: '>=3.5.0'
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
-    python_abi: 3.14.*
   url: https://conda.anaconda.org/conda-forge/win-64/scikit-learn-1.9.1-np2py314h1b5b07a_1.conda
   hash:
     md5: 665afb2be5e486e4dd94c4fe5e48eb7a
@@ -16500,15 +16500,15 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    python: ''
-    numpy: '>=1.25,<3'
-    vc: '>=14.3,<15'
-    vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
+    libblas: '>=3.9.0,<4.0a0'
     libcblas: '>=3.9.0,<4.0a0'
     liblapack: '>=3.9.0,<4.0a0'
-    libblas: '>=3.9.0,<4.0a0'
+    numpy: '>=1.25,<3'
+    python: ''
     python_abi: 3.14.*
+    ucrt: '>=10.0.20348.0'
+    vc: '>=14.3,<15'
+    vc14_runtime: '>=14.44.35208'
   url: https://conda.anaconda.org/conda-forge/win-64/scipy-1.18.1-py314h8c99b21_4.conda
   hash:
     md5: a2f8c5aa1bf6b1bf7e8572499c301109
@@ -16729,8 +16729,8 @@ package:
   platform: win-64
   dependencies:
     __win: ''
-    pywin32: ''
     python: ''
+    pywin32: ''
   url: https://conda.anaconda.org/conda-forge/noarch/send2trash-2.2.0-pyhe2676ad_0.conda
   hash:
     md5: 99df7b35cada57041bfb7dc0d8d75e71
@@ -16840,9 +16840,9 @@ package:
   manager: conda
   platform: win-64
   dependencies:
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
   url: https://conda.anaconda.org/conda-forge/win-64/simdjson-5.3.0-h18f690b_0.conda
   hash:
     md5: 3cc0308688e64a7141fba567667a89af
@@ -16990,9 +16990,9 @@ package:
   manager: conda
   platform: win-64
   dependencies:
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35211'
-    ucrt: '>=10.0.20348.0'
   url: https://conda.anaconda.org/conda-forge/win-64/snappy-1.3.1-hc23be69_2.conda
   hash:
     md5: 1546db745cb5b660efb896f7e5a3291c
@@ -17221,17 +17221,17 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    python: ''
+    formulaic: '>=1.1.0'
     numpy: '>=1.25,<3'
-    scipy: '>=1.8,!=1.9.2'
+    packaging: '>=21.3'
     pandas: '>=1.4,!=2.1.0'
     patsy: '>=0.5.6'
-    packaging: '>=21.3'
-    formulaic: '>=1.1.0'
+    python: ''
+    python_abi: 3.14.*
+    scipy: '>=1.8,!=1.9.2'
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
-    python_abi: 3.14.*
   url: https://conda.anaconda.org/conda-forge/win-64/statsmodels-0.15.0-np2py314hea88fa1_2.conda
   hash:
     md5: 9fc91bab302b183bcf3d6fee97e0a368
@@ -17342,8 +17342,8 @@ package:
   platform: win-64
   dependencies:
     __win: ''
-    pywinpty: '>=1.1.0'
     python: ''
+    pywinpty: '>=1.1.0'
     tornado: '>=6.1.0'
   url: https://conda.anaconda.org/conda-forge/noarch/terminado-0.18.1-pyh6dadd2b_1.conda
   hash:
@@ -17495,9 +17495,9 @@ package:
   manager: conda
   platform: win-64
   dependencies:
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
   url: https://conda.anaconda.org/conda-forge/win-64/tk-8.6.13-h967ab96_4.conda
   hash:
     md5: dd9eb33c99d352b6356f86964d6040f7
@@ -17661,10 +17661,10 @@ package:
   platform: win-64
   dependencies:
     python: ''
+    python_abi: 3.14.*
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35211'
-    ucrt: '>=10.0.20348.0'
-    python_abi: 3.14.*
   url: https://conda.anaconda.org/conda-forge/win-64/tornado-6.6.2-py314hccb96ef_0.conda
   hash:
     md5: 8dea831c959755e8658c2af065b166b3
@@ -18162,8 +18162,8 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    vcomp14: ==14.52.37029
     ucrt: '>=10.0.20348.0'
+    vcomp14: ==14.52.37029
   url: https://conda.anaconda.org/conda-forge/win-64/vc14_runtime-14.52.37029-hfcedb63_45.conda
   hash:
     md5: 8cb05bbd5cc17baa32ea8f470bfd3a82
@@ -18238,11 +18238,11 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    python: ''
     distlib: '>=0.4.3,<1'
     filelock: '>=3.24.2,<5'
     packaging: '>=26.3'
     platformdirs: '>=4.4,<5'
+    python: ''
     python-discovery: '>=1.6.1'
   url: https://conda.anaconda.org/conda-forge/noarch/virtualenv-21.15.14-pyh5ded981_0.conda
   hash:
@@ -18320,13 +18320,13 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    python: '>=3.11'
-    python-abi3: ''
-    vc: '>=14.3,<15'
-    vc14_runtime: '>=14.44.35211'
-    ucrt: '>=10.0.20348.0'
     _python_abi3_support: 1.*
     cpython: '>=3.11'
+    python: '>=3.11'
+    python-abi3: ''
+    ucrt: '>=10.0.20348.0'
+    vc: '>=14.3,<15'
+    vc14_runtime: '>=14.44.35211'
   url: https://conda.anaconda.org/conda-forge/win-64/wcwidth-0.9.6-py311h4b13a33_0.conda
   hash:
     md5: 2fa3de4f52a14d8e6749d8d73f26d430
@@ -18585,10 +18585,10 @@ package:
   platform: win-64
   dependencies:
     python: ''
+    python_abi: 3.14.*
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
-    python_abi: 3.14.*
   url: https://conda.anaconda.org/conda-forge/win-64/wrapt-2.5.2-py314hc5dbbe4_0.conda
   hash:
     md5: 5782e08970cba0b7cf5e2014231e311a
@@ -19089,9 +19089,9 @@ package:
   manager: conda
   platform: win-64
   dependencies:
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
   url: https://conda.anaconda.org/conda-forge/win-64/yaml-0.2.7-h7a3f0e1_0.conda
   hash:
     md5: 42f57087b6e28c9299e6ae1b62f63833
@@ -19149,11 +19149,11 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    vc: '>=14.3,<15'
-    vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
     krb5: '>=1.22.2,<1.23.0a0'
     libsodium: '>=1.0.22,<1.0.23.0a0'
+    ucrt: '>=10.0.20348.0'
+    vc: '>=14.3,<15'
+    vc14_runtime: '>=14.44.35208'
   url: https://conda.anaconda.org/conda-forge/win-64/zeromq-4.3.5-h3a581c9_12.conda
   hash:
     md5: fc0bef11265f13c4acd2ab4a7432d5ab
@@ -19350,13 +19350,13 @@ package:
   manager: conda
   platform: win-64
   dependencies:
-    python: ''
     cffi: '>=1.11'
-    zstd: '>=1.5.7,<1.6.0a0'
+    python: ''
+    python_abi: 3.14.*
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35211'
-    ucrt: '>=10.0.20348.0'
-    python_abi: 3.14.*
+    zstd: '>=1.5.7,<1.6.0a0'
   url: https://conda.anaconda.org/conda-forge/win-64/zstandard-0.25.0-py314hccb96ef_6.conda
   hash:
     md5: 488f809379f4f85868ab9a1b7497ce88
@@ -19407,10 +19407,10 @@ package:
   manager: conda
   platform: win-64
   dependencies:
+    libzlib: '>=1.3.2,<2.0a0'
+    ucrt: '>=10.0.20348.0'
     vc: '>=14.3,<15'
     vc14_runtime: '>=14.44.35208'
-    ucrt: '>=10.0.20348.0'
-    libzlib: '>=1.3.2,<2.0a0'
   url: https://conda.anaconda.org/conda-forge/win-64/zstd-1.5.7-h534d264_7.conda
   hash:
     md5: e4ac308c39d6d0e131154976da67cf3b
