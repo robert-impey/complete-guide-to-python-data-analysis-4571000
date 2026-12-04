@@ -17,7 +17,7 @@ dependencies:
 - pyarrow
 - pydantic
 - pytables
-- python=3.15
+- python=3.14
 - scikit-learn
 - scipy
 - seaborn

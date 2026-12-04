@@ -16,7 +16,7 @@ This repository includes Jupyter notebooks for most of the videos in the course,
 
 ## Local installation
 1. To use these exercise files on your computer, you must have the following installed:
-	- Python 3.12
+	- Python 3.14
     - Jupyter notebook
     - The Python packages listed in `requirements.txt`
 2. Clone this repository into your local machine using the terminal (Mac), CMD (Windows), or a GUI tool like SourceTree.
