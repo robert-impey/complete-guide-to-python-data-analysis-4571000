@@ -16,9 +16,9 @@ dependencies:
 - plotly
 - pyarrow
 - pydantic
-- python=3.12
+- pytables
+- python=3.15
 - scikit-learn
 - scipy
 - seaborn
 - statsmodels
-- tables
